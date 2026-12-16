@@ -5,8 +5,7 @@ extends CharacterBody2D
 ## Remplacez le dessin (_draw) par un AnimatedSprite2D pour habiller le personnage.
 
 @export var vitesse := 240.0
-@export var couleur := Color("76B729")
-
+@onready var anim: AnimatedSprite2D = $AnimatedSprite2D
 
 func _ready() -> void:
 	add_to_group("joueur")
@@ -15,6 +14,16 @@ func _ready() -> void:
 	zone.area_entered.connect(_on_zone_area_entered)
 	zone.area_exited.connect(_on_zone_area_exited)
 
+func _mettre_a_jour_animation() -> void:
+	if velocity.x > 0:
+		anim.play("droite")
+	elif velocity.x < 0:
+		anim.play("gauche")
+	elif velocity.y < 0:
+		anim.play("derriere")   
+	else:
+		anim.play("face")       
+
 
 func _physics_process(_delta: float) -> void:
 	if Dialogue.actif or Transition.occupe:
@@ -22,6 +31,7 @@ func _physics_process(_delta: float) -> void:
 	else:
 		velocity = Input.get_vector("gauche", "droite", "haut", "bas") * vitesse
 	move_and_slide()
+	_mettre_a_jour_animation()
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -44,10 +54,3 @@ func _on_zone_area_entered(cible: Area2D) -> void:
 func _on_zone_area_exited(cible: Area2D) -> void:
 	if cible.has_method("set_proche"):
 		cible.set_proche(false)
-
-
-func _draw() -> void:
-	draw_circle(Vector2.ZERO, 18, couleur)
-	draw_arc(Vector2.ZERO, 18, 0, TAU, 32, Color("222E76"), 3.0)
-	draw_circle(Vector2(-6, -4), 3, Color("222E76"))
-	draw_circle(Vector2(6, -4), 3, Color("222E76"))
