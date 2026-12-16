@@ -195,3 +195,254 @@
   }
 
 }
+
+
+{
+  "_DEFI_2_QUESTIONS": "========== LES 20 ENIGMES DU SPHINX ==========",
+
+  "questions": [
+    {
+      "id": 1,
+      "theme": "Fantasy",
+      "question": "Quelle créature légendaire renaît de ses propres cendres ?",
+      "choix": [
+        "Le Griffon",
+        "Le Phénix",
+        "Le Dragon",
+        "La Chimère"
+      ],
+      "bonne_reponse": 1
+    },
+    {
+      "id": 2,
+      "theme": "Fantasy",
+      "question": "Comment appelle-t-on généralement le royaume des morts dans les mythologies fantastiques ?",
+      "choix": [
+        "L'Olympe",
+        "L'Eldorado",
+        "Les Enfers",
+        "L'Atlantide"
+      ],
+      "bonne_reponse": 2
+    },
+    {
+      "id": 3,
+      "theme": "Fantasy",
+      "question": "Quelle créature est traditionnellement connue pour garder les trésors et les montagnes ?",
+      "choix": [
+        "Le Dragon",
+        "Le Centaure",
+        "La Sirène",
+        "Le Gobelin"
+      ],
+      "bonne_reponse": 0
+    },
+    {
+      "id": 4,
+      "theme": "Fantasy",
+      "question": "Dans les légendes, quelle arme est souvent associée au roi Arthur ?",
+      "choix": [
+        "Gungnir",
+        "Excalibur",
+        "Mjölnir",
+        "Durandal"
+      ],
+      "bonne_reponse": 1
+    },
+    {
+      "id": 5,
+      "theme": "Fantasy",
+      "question": "Quelle race fantastique est généralement associée aux forêts, à la longévité et au tir à l'arc ?",
+      "choix": [
+        "Les Nains",
+        "Les Orcs",
+        "Les Elfes",
+        "Les Trolls"
+      ],
+      "bonne_reponse": 2
+    },
+
+    {
+      "id": 6,
+      "theme": "Magie",
+      "question": "Quel élément est généralement associé aux sorts de pyromancie ?",
+      "choix": [
+        "L'Eau",
+        "Le Feu",
+        "La Terre",
+        "Le Vent"
+      ],
+      "bonne_reponse": 1
+    },
+    {
+      "id": 7,
+      "theme": "Magie",
+      "question": "Comment appelle-t-on un objet magique renfermant une partie de l'âme d'un sorcier ?",
+      "choix": [
+        "Un grimoire",
+        "Un talisman",
+        "Un horcruxe",
+        "Un sceptre"
+      ],
+      "bonne_reponse": 2
+    },
+    {
+      "id": 8,
+      "theme": "Magie",
+      "question": "Quel objet utilise traditionnellement un magicien pour canaliser sa magie ?",
+      "choix": [
+        "Une baguette",
+        "Un bouclier",
+        "Une boussole",
+        "Une lanterne"
+      ],
+      "bonne_reponse": 0
+    },
+    {
+      "id": 9,
+      "theme": "Magie",
+      "question": "Quel terme désigne l'art de transformer une matière en une autre dans les traditions magiques ?",
+      "choix": [
+        "La Divination",
+        "La Nécromancie",
+        "La Télékinésie",
+        "L'Alchimie"
+      ],
+      "bonne_reponse": 3
+    },
+    {
+      "id": 10,
+      "theme": "Magie",
+      "question": "Quel est le nom de la magie permettant de prédire l'avenir ?",
+      "choix": [
+        "L'Illusion",
+        "La Divination",
+        "L'Invocation",
+        "La Transmutation"
+      ],
+      "bonne_reponse": 1
+    },
+
+    {
+      "id": 11,
+      "theme": "Jeux vidéo",
+      "question": "Dans The Legend of Zelda, quel est le nom du héros principal ?",
+      "choix": [
+        "Zelda",
+        "Ganondorf",
+        "Link",
+        "Epona"
+      ],
+      "bonne_reponse": 2
+    },
+    {
+      "id": 12,
+      "theme": "Jeux vidéo",
+      "question": "Dans Dark Souls, quelle caractéristique permet principalement d'augmenter les points de vie ?",
+      "choix": [
+        "La Vigueur",
+        "La Force",
+        "La Foi",
+        "La Chance"
+      ],
+      "bonne_reponse": 0
+    },
+    {
+      "id": 13,
+      "theme": "Jeux vidéo",
+      "question": "Quel studio est à l'origine de la série The Witcher ?",
+      "choix": [
+        "Ubisoft",
+        "CD Projekt Red",
+        "FromSoftware",
+        "Rockstar Games"
+      ],
+      "bonne_reponse": 1
+    },
+    {
+      "id": 14,
+      "theme": "Jeux vidéo",
+      "question": "Dans Minecraft, quel matériau est nécessaire pour fabriquer une table d'enchantement ?",
+      "choix": [
+        "Du fer",
+        "De l'or",
+        "Du diamant",
+        "Du cuivre"
+      ],
+      "bonne_reponse": 2
+    },
+    {
+      "id": 15,
+      "theme": "Jeux vidéo",
+      "question": "Dans God of War, quel est le nom du fils de Kratos dans les jeux nordiques ?",
+      "choix": [
+        "Baldur",
+        "Mimir",
+        "Thor",
+        "Atreus"
+      ],
+      "bonne_reponse": 3
+    },
+
+    {
+      "id": 16,
+      "theme": "Coding",
+      "question": "Quel langage est principalement utilisé pour développer des applications Android natives ?",
+      "choix": [
+        "Kotlin",
+        "HTML",
+        "SQL",
+        "CSS"
+      ],
+      "bonne_reponse": 0
+    },
+    {
+      "id": 17,
+      "theme": "Coding",
+      "question": "En Java, quel mot-clé permet de créer une nouvelle instance d'une classe ?",
+      "choix": [
+        "class",
+        "new",
+        "static",
+        "return"
+      ],
+      "bonne_reponse": 1
+    },
+    {
+      "id": 18,
+      "theme": "Coding",
+      "question": "Que signifie HTML ?",
+      "choix": [
+        "High Text Machine Language",
+        "Hyper Tool Markup Language",
+        "HyperText Markup Language",
+        "Home Text Modern Language"
+      ],
+      "bonne_reponse": 2
+    },
+    {
+      "id": 19,
+      "theme": "Coding",
+      "question": "Quel symbole est utilisé pour commencer un commentaire sur une seule ligne en Java ?",
+      "choix": [
+        "##",
+        "<!--",
+        "**",
+        "//"
+      ],
+      "bonne_reponse": 3
+    },
+    {
+      "id": 20,
+      "theme": "Coding",
+      "question": "Quel est le résultat de cette expression en Java : 5 + 3 * 2 ?",
+      "choix": [
+        "16",
+        "11",
+        "13",
+        "10"
+      ],
+      "bonne_reponse": 1
+    }
+  ]
+}
