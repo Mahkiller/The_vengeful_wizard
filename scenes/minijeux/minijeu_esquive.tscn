@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://trqsgq65ji6x"]
 
-[ext_resource type="Script" uid="uid://d2v3jx22n8tux" path="res://scripts/labyrinthe.gd" id="1_1rdf6"]
+[ext_resource type="Script" uid="uid://bogage3nxsnlm" path="res://scripts/minijeu_esquive.gd" id="1_lvjir"]
 [ext_resource type="Texture2D" uid="uid://1rls1cbmj2kh" path="res://images/images_fond_et_artefact/ciel.png" id="2_lvjir"]
 [ext_resource type="Texture2D" uid="uid://2gud0vre4xet" path="res://images/images_perso/evil9.png" id="4_2tt5t"]
 [ext_resource type="PackedScene" uid="uid://3kctj2cwtcql" path="res://scenes/joueur.tscn" id="4_qnq0c"]
@@ -14,12 +14,36 @@ animations = [{
 "texture": ExtResource("4_2tt5t")
 }],
 "loop": 1,
-"name": &"default",
+"name": &"derriere",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_2tt5t")
+}],
+"loop": 1,
+"name": &"droite",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_2tt5t")
+}],
+"loop": 1,
+"name": &"face",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_2tt5t")
+}],
+"loop": 1,
+"name": &"gauche",
 "speed": 5.0
 }]
 
-[node name="Minijeu_labyrinthe" type="Node2D" unique_id=1878147624]
-script = ExtResource("1_1rdf6")
+[node name="Minijeu_Esquive" type="Node2D" unique_id=1878147624]
+script = ExtResource("1_lvjir")
 
 [node name="Fond" type="Sprite2D" parent="." unique_id=437592861]
 position = Vector2(640, 361)
@@ -33,7 +57,7 @@ position = Vector2(137, 414)
 position = Vector2(-5.9999847, -5.999977)
 scale = Vector2(0.92940277, 0.95680934)
 sprite_frames = SubResource("SpriteFrames_ga264")
-animation = &"default"
+animation = &"gauche"
 
 [node name="Pnj" parent="." unique_id=633985500 instance=ExtResource("5_ecwg0")]
 position = Vector2(1168, 455)
