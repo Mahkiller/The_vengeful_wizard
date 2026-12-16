@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://trqsgq65ji6x"]
+
+[ext_resource type="Script" uid="uid://d2v3jx22n8tux" path="res://scripts/labyrinthe.gd" id="1_1rdf6"]
+[ext_resource type="Texture2D" uid="uid://1rls1cbmj2kh" path="res://images/images_fond_et_artefact/ciel.png" id="2_lvjir"]
+[ext_resource type="Texture2D" uid="uid://2gud0vre4xet" path="res://images/images_perso/evil9.png" id="4_2tt5t"]
+[ext_resource type="PackedScene" uid="uid://3kctj2cwtcql" path="res://scenes/joueur.tscn" id="4_qnq0c"]
+[ext_resource type="PackedScene" uid="uid://bd4gktl3ux0t3" path="res://scenes/pnj.tscn" id="5_ecwg0"]
+[ext_resource type="Texture2D" uid="uid://c6kmyp2hw6rr0" path="res://images/images_perso/wizard2.png" id="6_wy2an"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ga264"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_2tt5t")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Minijeu_labyrinthe" type="Node2D" unique_id=1878147624]
+script = ExtResource("1_1rdf6")
+
+[node name="Fond" type="Sprite2D" parent="." unique_id=437592861]
+position = Vector2(640, 361)
+texture = ExtResource("2_lvjir")
+metadata/_edit_group_ = true
+
+[node name="Joueur" parent="." unique_id=1566621886 instance=ExtResource("4_qnq0c")]
+position = Vector2(137, 414)
+
+[node name="AnimatedSprite2D" parent="Joueur" index="0" unique_id=1019125858]
+position = Vector2(-5.9999847, -5.999977)
+scale = Vector2(0.92940277, 0.95680934)
+sprite_frames = SubResource("SpriteFrames_ga264")
+animation = &"default"
+
+[node name="Pnj" parent="." unique_id=633985500 instance=ExtResource("5_ecwg0")]
+position = Vector2(1168, 455)
+
+[node name="Sprite2D" parent="Pnj" index="0" unique_id=1176498410]
+position = Vector2(4.000023, 8.999992)
+scale = Vector2(0.71014506, 0.7101451)
+texture = ExtResource("6_wy2an")
+
+[editable path="Joueur"]
+[editable path="Pnj"]
