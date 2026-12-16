@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://l561it6xftnp"
-path="res://.godot/imported/AtkinsonHyperlegible-Regular.ttf-ed6ded9a412648b9fbd4f654fd694aaa.fontdata"
+path="res://.godot/imported/AtkinsonHyperlegible-Regular.ttf-0679050915f7b9ece6632631ea68802c.fontdata"
 
 [deps]
 
-source_file="res://images/Atkinson_Hyperlegible/AtkinsonHyperlegible-Regular.ttf"
-dest_files=["res://.godot/imported/AtkinsonHyperlegible-Regular.ttf-ed6ded9a412648b9fbd4f654fd694aaa.fontdata"]
+source_file="res://fonts/Atkinson_Hyperlegible/AtkinsonHyperlegible-Regular.ttf"
+dest_files=["res://.godot/imported/AtkinsonHyperlegible-Regular.ttf-0679050915f7b9ece6632631ea68802c.fontdata"]
 
 [params]
 

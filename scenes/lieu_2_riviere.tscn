@@ -2,10 +2,11 @@
 
 [ext_resource type="Script" uid="uid://diee2iq7d7s6v" path="res://scripts/lieu.gd" id="1"]
 [ext_resource type="PackedScene" uid="uid://3kctj2cwtcql" path="res://scenes/joueur.tscn" id="2"]
-[ext_resource type="Texture2D" uid="uid://bwn1gff7giw88" path="res://images/images_fond_et_artefact/chateau.png" id="2_baqls"]
+[ext_resource type="Texture2D" uid="uid://hnpq7xb4e184" path="res://images/images_fond_et_artefact/chateaudonjon.png" id="2_baqls"]
 [ext_resource type="PackedScene" uid="uid://bd4gktl3ux0t3" path="res://scenes/pnj.tscn" id="3"]
 [ext_resource type="PackedScene" uid="uid://dandx3qjc78i7" path="res://scenes/sortie.tscn" id="4"]
 [ext_resource type="PackedScene" uid="uid://bgiw5uffx85yw" path="res://scenes/borne.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://dlv5k8t8aikui" path="res://images/images_fond_et_artefact/portail.png" id="7_qhoun"]
 
 [node name="LieuRiviere" type="Node2D" unique_id=2002019318]
 script = ExtResource("1")
@@ -13,15 +14,15 @@ nom_lieu = "riviere"
 titre = "La rivière"
 couleur_fond = Color(0.839, 0.918, 0.949, 1)
 dialogue_arrivee = "riviere_arrivee"
-minijeu_scene = "res://scenes/minijeux/minijeu_tri.tscn"
+minijeu_scene = "uid://cyr0tpe7r61hq"
 minijeu_nom = "tri_riviere"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1670242259]
+position = Vector2(634, 362)
+texture = ExtResource("2_baqls")
 
 [node name="Depart" type="Marker2D" parent="." unique_id=1479162779]
 position = Vector2(640, 540)
-
-[node name="Sprite2D" type="Sprite2D" parent="Depart" unique_id=1670242259]
-position = Vector2(-6, -178)
-texture = ExtResource("2_baqls")
 
 [node name="Retour" parent="." unique_id=1834539075 instance=ExtResource("4")]
 position = Vector2(640, 664)
@@ -41,5 +42,11 @@ couleur = Color(0.18, 0.525, 0.671, 1)
 [node name="Borne" parent="." unique_id=1682245616 instance=ExtResource("5")]
 position = Vector2(920, 300)
 
+[node name="Sprite2D" parent="Borne" index="1" unique_id=1469082430]
+texture = ExtResource("7_qhoun")
+
 [node name="Joueur" parent="." unique_id=93816198 instance=ExtResource("2")]
 position = Vector2(640, 540)
+
+[editable path="PnjSoa"]
+[editable path="Borne"]

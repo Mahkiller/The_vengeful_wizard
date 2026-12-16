@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://7lyinpq7rciu"
-path="res://.godot/imported/MedievalSharp-Regular.ttf-afb5f23737a0e2edbc5f1dc92decbb20.fontdata"
+path="res://.godot/imported/MedievalSharp-Regular.ttf-35568b0f29eb29752a5a5ca731983b62.fontdata"
 
 [deps]
 
-source_file="res://images/MedievalSharp/MedievalSharp-Regular.ttf"
-dest_files=["res://.godot/imported/MedievalSharp-Regular.ttf-afb5f23737a0e2edbc5f1dc92decbb20.fontdata"]
+source_file="res://fonts/MedievalSharp/MedievalSharp-Regular.ttf"
+dest_files=["res://.godot/imported/MedievalSharp-Regular.ttf-35568b0f29eb29752a5a5ca731983b62.fontdata"]
 
 [params]
 

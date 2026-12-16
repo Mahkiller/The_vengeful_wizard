@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://cxbg258dp8h6f"
-path="res://.godot/imported/AtkinsonHyperlegible-Italic.ttf-c7bc96359fa7b2480d4f86c9c9ece0a5.fontdata"
+path="res://.godot/imported/AtkinsonHyperlegible-Italic.ttf-6cb70b677a32b0f9b93121c0df98cd9d.fontdata"
 
 [deps]
 
-source_file="res://images/Atkinson_Hyperlegible/AtkinsonHyperlegible-Italic.ttf"
-dest_files=["res://.godot/imported/AtkinsonHyperlegible-Italic.ttf-c7bc96359fa7b2480d4f86c9c9ece0a5.fontdata"]
+source_file="res://fonts/Atkinson_Hyperlegible/AtkinsonHyperlegible-Italic.ttf"
+dest_files=["res://.godot/imported/AtkinsonHyperlegible-Italic.ttf-6cb70b677a32b0f9b93121c0df98cd9d.fontdata"]
 
 [params]
 
