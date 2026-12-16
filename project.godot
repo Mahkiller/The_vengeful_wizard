@@ -1,0 +1,26 @@
+; Fichier de configuration du projet Godot (ne pas modifier à la main sans raison).
+config_version=5
+
+[application]
+
+config/name="Projet Exploration"
+run/main_scene="res://scenes/carte.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[autoload]
+
+GameState="*res://scripts/game_state.gd"
+Transition="*res://scripts/transition.gd"
+Dialogue="*res://scripts/dialogue.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
