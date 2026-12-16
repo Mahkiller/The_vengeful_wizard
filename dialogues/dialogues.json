@@ -21,6 +21,13 @@
       "Va voir la borne « Défi » : trie les fruits mûrs à gauche, les abîmés à droite."
     ]
   },
+  "quizz_chevalier": {
+    "nom": "Le chevalier",
+    "lignes": [
+      "Halte ! Nul ne franchit ces portes sans résoudre mes énigmes.",
+      "Réponds juste à deux énigmes sur trois, et le passage s'ouvrira."
+    ]
+  },
   "marche_rado_apres": {
     "nom": "Rado",
     "lignes": [

@@ -40,9 +40,11 @@ drapeau_apres = "minijeu_tri_riviere_reussi"
 couleur = Color(0.18, 0.525, 0.671, 1)
 
 [node name="Borne" parent="." unique_id=1682245616 instance=ExtResource("5")]
-position = Vector2(920, 300)
+position = Vector2(1200, 328)
 
 [node name="Sprite2D" parent="Borne" index="1" unique_id=1469082430]
+position = Vector2(1.0000229, 2.0000153)
+scale = Vector2(0.2564163, 0.23571943)
 texture = ExtResource("7_qhoun")
 
 [node name="Joueur" parent="." unique_id=93816198 instance=ExtResource("2")]

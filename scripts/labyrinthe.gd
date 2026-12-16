@@ -49,7 +49,6 @@ func _ready() -> void:
 	_label_info.add_theme_color_override("font_color", Color.WHITE)
 	add_child(_label_info)
 
-
 func _process(delta: float) -> void:
 	if not _actif:
 		return

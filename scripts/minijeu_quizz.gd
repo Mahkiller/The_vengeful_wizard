@@ -138,6 +138,8 @@ func _dessiner_quizz() -> void:
 			_ui.draw_rect(rect, fond)
 			_ui.draw_string(police, Vector2(rect.position.x, rect.position.y + 36),
 					str(reponses[i]), HORIZONTAL_ALIGNMENT_CENTER, rect.size.x, 26, Color.WHITE)
+	
+		
 
 	_ui.draw_string(police, Vector2(0, 660), _message,
 			HORIZONTAL_ALIGNMENT_CENTER, 1280, 26, Color("F5B700"))
