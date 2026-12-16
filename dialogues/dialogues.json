@@ -1,14 +1,17 @@
 
 {
+  "_PARTIE_1": "========== DEFI 1 : LE GARDIEN DU LABYRINTHE ==========",
+
   "carte_intro": {
     "nom": "Narrateur",
     "lignes": [
       "Bienvenue dans les terres mystiques d'Indeval.",
       "Vous incarnez Gary, un puissant magicien autrefois trahi par son frère d'armes, Voldax.",
-      "Déplacez-vous avec les flèches ou WASD. Appuyez sur E pour parler ou interagir.",
+      "Déplacez-vous avec les flèches ou ZQSD. Appuyez sur E pour parler ou interagir.",
       "Votre quête commence devant un ancien sanctuaire. Retrouvez vos pouvoirs perdus !"
     ]
   },
+
   "sanctuaire_arrivee": {
     "nom": "Narrateur",
     "lignes": [
@@ -17,6 +20,7 @@
       "Un mystérieux elfe semble attendre son arrivée."
     ]
   },
+
   "sanctuaire_lumis": {
     "nom": "Lumis",
     "lignes": [
@@ -24,6 +28,7 @@
       "Je me nomme Lumis, gardien de ce sanctuaire et humble serviteur du seigneur Voldax."
     ]
   },
+
   "sanctuaire_gary": {
     "nom": "Gary",
     "lignes": [
@@ -31,6 +36,7 @@
       "Es-tu ici pour m'empêcher de récupérer ce qui m'appartient ?"
     ]
   },
+
   "sanctuaire_lumis_test": {
     "nom": "Lumis",
     "lignes": [
@@ -39,6 +45,7 @@
       "Si vous souhaitez retrouver vos pouvoirs, vous devrez prouver que vous êtes digne de les posséder à nouveau."
     ]
   },
+
   "sanctuaire_gary_doute": {
     "nom": "Gary",
     "lignes": [
@@ -46,6 +53,7 @@
       "Rien ne me garantit que ce portail ne dissimule pas un piège."
     ]
   },
+
   "sanctuaire_lumis_serment": {
     "nom": "Lumis",
     "lignes": [
@@ -55,6 +63,7 @@
       "Franchissez ce portail. Votre destinée vous attend de l'autre côté."
     ]
   },
+
   "sanctuaire_gary_depart": {
     "nom": "Gary",
     "lignes": [
@@ -63,6 +72,7 @@
       "Voldax... Je reviendrai."
     ]
   },
+
   "labyrinthe_arrivee": {
     "nom": "Narrateur",
     "lignes": [
@@ -71,6 +81,7 @@
       "Au plus profond de ce lieu repose le premier artefact perdu."
     ]
   },
+
   "labyrinthe_defi": {
     "nom": "Narrateur",
     "lignes": [
@@ -78,6 +89,7 @@
       "Pour atteindre l'artefact, Gary devra surmonter les épreuves qui lui barrent la route."
     ]
   },
+
   "labyrinthe_reussite": {
     "nom": "Narrateur",
     "lignes": [
@@ -87,6 +99,7 @@
     ],
     "donne_objet": "Premier artefact"
   },
+
   "labyrinthe_fin": {
     "nom": "Gary",
     "lignes": [
@@ -95,5 +108,90 @@
       "Voldax, prépare-toi. Notre prochaine rencontre sera bien différente."
     ],
     "pose_drapeau": "partie_1_terminee"
+  },
+
+
+  "_PARTIE_2": "========== DEFI 2 : LE SPHINX ET LES QUATRE ENIGMES ==========",
+
+  "sphinx_arrivee": {
+    "nom": "Narrateur",
+    "lignes": [
+      "Après avoir récupéré son premier artefact, Gary reprend sa route vers les terres oubliées d'Indeval.",
+      "Son voyage le conduit jusqu'à un territoire désertique, où les ruines d'une ancienne civilisation reposent sous le sable.",
+      "Au milieu de ces vestiges se dresse un immense sanctuaire.",
+      "À son entrée repose une créature imposante, mi-homme, mi-lion : le Sphinx, gardien du second artefact."
+    ]
+  },
+
+  "sphinx_rencontre": {
+    "nom": "Sphinx",
+    "lignes": [
+      "Qui ose troubler mon sommeil millénaire ? Décline ton identité, mortel !"
+    ]
+  },
+
+  "sphinx_gary": {
+    "nom": "Gary",
+    "lignes": [
+      "Je suis ici pour récupérer ce qui m'appartient."
+    ]
+  },
+
+  "sphinx_question": {
+    "nom": "Sphinx",
+    "lignes": [
+      "Ce qui t'appartient, dis-tu ? De quoi parles-tu, aventurier ?"
+    ]
+  },
+
+  "sphinx_gary_reponse": {
+    "nom": "Gary",
+    "lignes": [
+      "Je sais que tu travailles pour ce monstre de Voldax.",
+      "Et je sais également que l'un de mes artefacts est scellé ici."
+    ]
+  },
+
+  "sphinx_reconnaissance": {
+    "nom": "Sphinx",
+    "lignes": [
+      "Voldax... Ainsi, tu connais mon maître.",
+      "Attends... Serais-tu Gary, son ancien et plus fidèle compagnon d'armes ?"
+    ]
+  },
+
+  "sphinx_gary_identite": {
+    "nom": "Gary",
+    "lignes": [
+      "Lui-même. Et je suis venu reprendre mes pouvoirs."
+    ]
+  },
+
+  "sphinx_defi": {
+    "nom": "Sphinx",
+    "lignes": [
+      "Voilà qui est inattendu ! L'ancien compagnon de mon maître vient réclamer ce qu'il a perdu.",
+      "Soit ! Puisque tu prétends être digne de retrouver ta puissance, je vais te soumettre à une épreuve.",
+      "Je vais te poser quatre énigmes. Tu devras répondre correctement à chacune d'entre elles.",
+      "Une seule erreur suffira à prouver que tu n'es pas digne de cet artefact."
+    ]
+  },
+
+  "sphinx_gary_defi": {
+    "nom": "Gary",
+    "lignes": [
+      "Quatre énigmes, dis-tu ? Voilà un défi bien modeste.",
+      "Je suis prêt. Que ton épreuve commence !"
+    ]
+  },
+
+  "sphinx_fin_dialogue": {
+    "nom": "Sphinx",
+    "lignes": [
+      "Ne te montre pas trop présomptueux, Gary.",
+      "La force ne te sera d'aucune utilité ici.",
+      "Seule ta sagesse pourra te conduire jusqu'à ton précieux artefact..."
+    ]
   }
+
 }
