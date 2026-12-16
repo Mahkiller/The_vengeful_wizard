@@ -1,72 +1,99 @@
+
 {
   "carte_intro": {
     "nom": "Narrateur",
     "lignes": [
-      "Bienvenue ! Trois lieux t'attendent : le marché, la rivière et la colline.",
-      "Déplace-toi avec les flèches ou ZQSD. Appuie sur E pour parler ou agir.",
-      "Commence par le marché."
+      "Bienvenue dans les terres mystiques d'Indeval.",
+      "Vous incarnez Gary, un puissant magicien autrefois trahi par son frère d'armes, Voldax.",
+      "Déplacez-vous avec les flèches ou WASD. Appuyez sur E pour parler ou interagir.",
+      "Votre quête commence devant un ancien sanctuaire. Retrouvez vos pouvoirs perdus !"
     ]
   },
-  "marche_arrivee": {
+  "sanctuaire_arrivee": {
     "nom": "Narrateur",
     "lignes": [
-      "Le marché est en pleine effervescence.",
-      "Rado semble avoir besoin d'aide pour trier sa marchandise."
+      "Après plusieurs jours de voyage, Gary atteint les vestiges d'un ancien sanctuaire.",
+      "Un immense portail de pierre se dresse devant lui, couvert de runes anciennes.",
+      "Un mystérieux elfe semble attendre son arrivée."
     ]
   },
-  "marche_rado": {
-    "nom": "Rado",
+  "sanctuaire_lumis": {
+    "nom": "Lumis",
     "lignes": [
-      "Bonjour ! Mes paniers sont tous mélangés.",
-      "Va voir la borne « Défi » : trie les fruits mûrs à gauche, les abîmés à droite."
+      "Salutations, noble magicien. Que les bénédictions de la Mère Nature accompagnent votre voyage.",
+      "Je me nomme Lumis, gardien de ce sanctuaire et humble serviteur du seigneur Voldax."
     ]
   },
-  "marche_rado_apres": {
-    "nom": "Rado",
+  "sanctuaire_gary": {
+    "nom": "Gary",
     "lignes": [
-      "Merci, tu m'as sauvé la matinée !",
-      "Prends cette clé de bois. Elle ouvrira le chemin de la rivière."
-    ],
-    "donne_objet": "Clé de bois"
+      "Voldax... Ainsi, son influence s'étend jusque dans ces terres.",
+      "Es-tu ici pour m'empêcher de récupérer ce qui m'appartient ?"
+    ]
   },
-  "riviere_arrivee": {
+  "sanctuaire_lumis_test": {
+    "nom": "Lumis",
+    "lignes": [
+      "Nullement, noble magicien. Je suis ici pour vous soumettre à une épreuve.",
+      "L'artefact que vous recherchez repose au cœur de ce labyrinthe.",
+      "Si vous souhaitez retrouver vos pouvoirs, vous devrez prouver que vous êtes digne de les posséder à nouveau."
+    ]
+  },
+  "sanctuaire_gary_doute": {
+    "nom": "Gary",
+    "lignes": [
+      "Et pourquoi devrais-je croire un serviteur de Voldax ?",
+      "Rien ne me garantit que ce portail ne dissimule pas un piège."
+    ]
+  },
+  "sanctuaire_lumis_serment": {
+    "nom": "Lumis",
+    "lignes": [
+      "Votre méfiance est légitime, magicien.",
+      "Je vous donne ma parole, sur mon nom et sur l'Arbre-Monde lui-même : je n'interviendrai en aucune manière dans votre épreuve.",
+      "Que les racines de l'Arbre-Monde guident vos pas et que la lumière de la Mère Nature éclaire votre chemin.",
+      "Franchissez ce portail. Votre destinée vous attend de l'autre côté."
+    ]
+  },
+  "sanctuaire_gary_depart": {
+    "nom": "Gary",
+    "lignes": [
+      "Très bien. J'espère simplement que ton seigneur n'aura pas à regretter de m'avoir laissé passer.",
+      "Mon pouvoir m'a été arraché, mais ma volonté demeure intacte.",
+      "Voldax... Je reviendrai."
+    ]
+  },
+  "labyrinthe_arrivee": {
     "nom": "Narrateur",
     "lignes": [
-      "L'eau coule doucement. Soa pêche sur la berge."
+      "Gary franchit le portail et pénètre dans un ancien labyrinthe oublié.",
+      "Les murs sont couverts de runes mystérieuses et d'anciennes inscriptions.",
+      "Au plus profond de ce lieu repose le premier artefact perdu."
     ]
   },
-  "riviere_soa": {
-    "nom": "Soa",
-    "lignes": [
-      "Les poissons ne mordent plus. Peux-tu m'aider à trier mes prises ?"
-    ]
-  },
-  "riviere_soa_apres": {
-    "nom": "Soa",
-    "lignes": [
-      "Bravo ! Voici une plume de héron, un porte-bonheur.",
-      "Tojo t'attend en haut de la colline."
-    ],
-    "donne_objet": "Plume de héron"
-  },
-  "colline_arrivee": {
+  "labyrinthe_defi": {
     "nom": "Narrateur",
     "lignes": [
-      "Le vent souffle fort au sommet. Tojo regarde l'horizon."
+      "Le labyrinthe est protégé par une ancienne magie.",
+      "Pour atteindre l'artefact, Gary devra surmonter les épreuves qui lui barrent la route."
     ]
   },
-  "colline_tojo": {
-    "nom": "Tojo",
+  "labyrinthe_reussite": {
+    "nom": "Narrateur",
     "lignes": [
-      "Tu as fait un long chemin. Un dernier défi, et l'histoire est complète."
-    ]
-  },
-  "colline_tojo_apres": {
-    "nom": "Tojo",
-    "lignes": [
-      "Tu as réuni tous les indices.",
-      "Voici la fin de cet exemple. À vous d'écrire la vraie histoire !"
+      "Les anciennes protections s'effondrent.",
+      "Au centre d'une salle oubliée, Gary découvre son premier artefact.",
+      "Une énergie magique familière commence à rayonner autour de lui."
     ],
-    "pose_drapeau": "fin_jeu"
+    "donne_objet": "Premier artefact"
+  },
+  "labyrinthe_fin": {
+    "nom": "Gary",
+    "lignes": [
+      "Enfin... Je sens à nouveau cette énergie.",
+      "Ce n'est que le début. Chaque artefact me rapprochera de mon ancienne puissance.",
+      "Voldax, prépare-toi. Notre prochaine rencontre sera bien différente."
+    ],
+    "pose_drapeau": "partie_1_terminee"
   }
 }
