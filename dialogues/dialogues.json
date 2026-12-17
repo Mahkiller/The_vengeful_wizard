@@ -1,4 +1,3 @@
-
 {
   "_PARTIE_1": "========== DEFI 1 : LE GARDIEN DU LABYRINTHE ==========",
 
@@ -110,41 +109,40 @@
     "pose_drapeau": "partie_1_terminee"
   },
 
+  "_PARTIE_2": "========== DEFI 2 : LE CHEVALIER ET SES ENIGMES ==========",
 
-  "_PARTIE_2": "========== DEFI 2 : LE SPHINX ET LES QUATRE ENIGMES ==========",
-
-  "sphinx_arrivee": {
+  "chevalier_arrivee": {
     "nom": "Narrateur",
     "lignes": [
       "Après avoir récupéré son premier artefact, Gary reprend sa route vers les terres oubliées d'Indeval.",
       "Son voyage le conduit jusqu'à un territoire désertique, où les ruines d'une ancienne civilisation reposent sous le sable.",
-      "Au milieu de ces vestiges se dresse un immense sanctuaire.",
-      "À son entrée repose une créature imposante, mi-homme, mi-lion : le Sphinx, gardien du second artefact."
+      "Au milieu de ces vestiges se dresse un immense château.",
+      "À son entrée se tient un chevalier imposant, gardien du second artefact."
     ]
   },
 
-  "sphinx_rencontre": {
-    "nom": "Sphinx",
+  "chevalier_rencontre": {
+    "nom": "Le chevalier",
     "lignes": [
-      "Qui ose troubler mon sommeil millénaire ? Décline ton identité, mortel !"
+      "Qui ose s'approcher de ces lieux ? Déclare ton identité, étranger !"
     ]
   },
 
-  "sphinx_gary": {
+  "chevalier_gary": {
     "nom": "Gary",
     "lignes": [
       "Je suis ici pour récupérer ce qui m'appartient."
     ]
   },
 
-  "sphinx_question": {
-    "nom": "Sphinx",
+  "chevalier_question": {
+    "nom": "Le chevalier",
     "lignes": [
       "Ce qui t'appartient, dis-tu ? De quoi parles-tu, aventurier ?"
     ]
   },
 
-  "sphinx_gary_reponse": {
+  "chevalier_gary_reponse": {
     "nom": "Gary",
     "lignes": [
       "Je sais que tu travailles pour ce monstre de Voldax.",
@@ -152,297 +150,159 @@
     ]
   },
 
-  "sphinx_reconnaissance": {
-    "nom": "Sphinx",
+  "chevalier_reconnaissance": {
+    "nom": "Le chevalier",
     "lignes": [
       "Voldax... Ainsi, tu connais mon maître.",
       "Attends... Serais-tu Gary, son ancien et plus fidèle compagnon d'armes ?"
     ]
   },
 
-  "sphinx_gary_identite": {
+  "chevalier_gary_identite": {
     "nom": "Gary",
     "lignes": [
       "Lui-même. Et je suis venu reprendre mes pouvoirs."
     ]
   },
 
-  "sphinx_defi": {
-    "nom": "Sphinx",
+  "chevalier_defi": {
+    "nom": "Le chevalier",
     "lignes": [
       "Voilà qui est inattendu ! L'ancien compagnon de mon maître vient réclamer ce qu'il a perdu.",
       "Soit ! Puisque tu prétends être digne de retrouver ta puissance, je vais te soumettre à une épreuve.",
-      "Je vais te poser quatre énigmes. Tu devras répondre correctement à chacune d'entre elles.",
+      "Je vais te poser quelques énigmes. Tu devras répondre correctement à la plupart d'entre elles.",
       "Une seule erreur suffira à prouver que tu n'es pas digne de cet artefact."
     ]
   },
 
-  "sphinx_gary_defi": {
+  "chevalier_gary_defi": {
     "nom": "Gary",
     "lignes": [
-      "Quatre énigmes, dis-tu ? Voilà un défi bien modeste.",
+      "Des énigmes, dis-tu ? Voilà un défi bien modeste.",
       "Je suis prêt. Que ton épreuve commence !"
     ]
   },
 
-  "sphinx_fin_dialogue": {
-    "nom": "Sphinx",
+  "chevalier_fin_dialogue": {
+    "nom": "Le chevalier",
     "lignes": [
       "Ne te montre pas trop présomptueux, Gary.",
       "La force ne te sera d'aucune utilité ici.",
       "Seule ta sagesse pourra te conduire jusqu'à ton précieux artefact..."
     ]
+  },
+
+  "quizz_chevalier": {
+    "nom": "Le chevalier",
+    "lignes": [
+      "Halte-là, aventurier ! Nul ne franchit ces portes sans avoir prouvé sa sagesse.",
+      "Je vais te soumettre à trois énigmes. Réponds correctement à au moins deux d'entre elles.",
+      "Réfléchis bien... chaque réponse compte.",
+      "Que l'épreuve commence !"
+    ]
+  },
+
+  "_LIEUX": "========== DIALOGUES DES LIEUX ==========",
+
+  "marche_arrivee": {
+    "nom": "Narrateur",
+    "lignes": [
+      "Après plusieurs jours de voyage, Gary atteint les vestiges d'un ancien sanctuaire.",
+      "Un immense portail de pierre se dresse devant lui, couvert de runes anciennes.",
+      "Un mystérieux elfe semble attendre son arrivée."
+    ]
+  },
+
+  "marche_rado": {
+    "nom": "",
+    "lignes": [
+      "Lumis : Salutations, noble magicien. Que les bénédictions de la Mère Nature accompagnent votre voyage.",
+      "Lumis : Je me nomme Lumis, gardien de ce sanctuaire et humble serviteur du seigneur Voldax.",
+      "Gary : Voldax... Ainsi, son influence s'étend jusque dans ces terres. Es-tu ici pour m'empêcher de récupérer ce qui m'appartient ?",
+      "Lumis : Nullement, noble magicien. Je suis ici pour vous soumettre à une épreuve.",
+      "Lumis : L'artefact que vous recherchez repose au cœur de ce labyrinthe.",
+      "Lumis : Si vous souhaitez retrouver vos pouvoirs, vous devrez prouver que vous êtes digne de les posséder à nouveau.",
+      "Gary : Et pourquoi devrais-je croire un serviteur de Voldax ? Rien ne me garantit que ce portail ne dissimule pas un piège.",
+      "Lumis : Votre méfiance est légitime, magicien. Je vous donne ma parole, sur mon nom et sur l'Arbre-Monde lui-même.",
+      "Lumis : Je n'interviendrai en aucune manière dans votre épreuve. Que les racines de l'Arbre-Monde guident vos pas.",
+      "Lumis : Franchissez ce portail jusqu'à la borne. Votre destinée vous attend de l'autre côté."
+    ]
+  },
+
+  "marche_rado_apres": {
+    "nom": "",
+    "lignes": [
+      "Lumis : Vous avez traversé le labyrinthe... impressionnant.",
+      "Gary : Enfin... Je sens à nouveau cette énergie. Ce n'est que le début.",
+      "Gary : Chaque artefact me rapprochera de mon ancienne puissance.",
+      "Lumis : L'artefact est vôtre, magicien. Vous l'avez mérité.",
+      "Lumis : Que l'Arbre-Monde guide vos pas vers la prochaine épreuve.",
+      "Gary : Voldax, prépare-toi. Notre prochaine rencontre sera bien différente."
+    ]
+  },
+
+  "riviere_arrivee": {
+    "nom": "Narrateur",
+    "lignes": [
+      "Gary franchit les grandes portes d'un château imposant aux tours sombres.",
+      "Les couloirs de pierre résonnent de ses pas.",
+      "Au centre de la cour, un chevalier en armure l'attend, immobile."
+    ]
+  },
+
+  "riviere_soa": {
+    "nom": "",
+    "lignes": [
+      "Le chevalier : Qui ose s'approcher de ces lieux ? Déclare ton identité, étranger !",
+      "Gary : Je suis ici pour récupérer ce qui m'appartient.",
+      "Le chevalier : Ce qui t'appartient, dis-tu ? De quoi parles-tu, aventurier ?",
+      "Gary : Je sais que tu travailles pour ce monstre de Voldax. Et je sais également que l'un de mes artefacts est scellé ici.",
+      "Le chevalier : Voldax... Ainsi, tu connais mon maître. Attends... Serais-tu Gary, son ancien compagnon d'armes ?",
+      "Gary : Lui-même. Et je suis venu reprendre mes pouvoirs.",
+      "Le chevalier : Voilà qui est inattendu ! L'ancien compagnon de mon maître vient réclamer ce qu'il a perdu.",
+      "Le chevalier : Soit ! Puisque tu prétends être digne de retrouver ta puissance, je vais te soumettre à une épreuve.",
+      "Gary : Je suis prêt. Que ton épreuve commence !",
+      "Le chevalier : Ne te montre pas trop présomptueux, Gary. La force ne te sera d'aucune utilité ici.",
+      "Le chevalier : Va jusqu'à la borne. Seule ta sagesse pourra te conduire jusqu'à ton précieux artefact..."
+    ]
+  },
+
+  "riviere_soa_apres": {
+    "nom": "",
+    "lignes": [
+      "Le chevalier : Tu as surmonté l'épreuve du château. Je n'aurais pas cru cela possible.",
+      "Le chevalier : L'artefact t'appartient désormais, magicien.",
+      "Gary : Un deuxième artefact récupéré. Ma puissance revient peu à peu.",
+      "Gary : Voldax ne pourra pas m'arrêter indéfiniment.",
+      "Le chevalier : Continue ta route, Gary. Voldax ne t'attend pas, mais il sait que tu viens.",
+      "Gary : Qu'il m'attende. Je serai prêt."
+    ]
+  },
+
+  "colline_arrivee": {
+    "nom": "Narrateur",
+    "lignes": [
+      "Gary gravit une colline balayée par le vent, offrant une vue imprenable sur Indeval.",
+      "Au sommet, un vieil homme observe l'horizon.",
+      "Il se retourne à l'approche de Gary."
+    ]
+  },
+
+  "colline_tojo": {
+    "nom": "Tojo",
+    "lignes": [
+      "Ah, un nouveau visage par ici ! Cela faisait longtemps.",
+      "Je collectionne des objets rares, mais j'ai du mal à les classer.",
+      "Tu as l'air capable. Pourrais-tu m'aider ?"
+    ]
+  },
+
+  "colline_tojo_apres": {
+    "nom": "Tojo",
+    "lignes": [
+      "Remarquable ! Tu as fait ça avec une aisance déconcertante.",
+      "Voilà ta récompense, tu la mérites amplement.",
+      "Reviens me voir quand tu veux, voyageur."
+    ]
   }
-
-}
-
-
-{
-  "_DEFI_2_QUESTIONS": "========== LES 20 ENIGMES DU SPHINX ==========",
-
-  "questions": [
-    {
-      "id": 1,
-      "theme": "Fantasy",
-      "question": "Quelle créature légendaire renaît de ses propres cendres ?",
-      "choix": [
-        "Le Griffon",
-        "Le Phénix",
-        "Le Dragon",
-        "La Chimère"
-      ],
-      "bonne_reponse": 1
-    },
-    {
-      "id": 2,
-      "theme": "Fantasy",
-      "question": "Comment appelle-t-on généralement le royaume des morts dans les mythologies fantastiques ?",
-      "choix": [
-        "L'Olympe",
-        "L'Eldorado",
-        "Les Enfers",
-        "L'Atlantide"
-      ],
-      "bonne_reponse": 2
-    },
-    {
-      "id": 3,
-      "theme": "Fantasy",
-      "question": "Quelle créature est traditionnellement connue pour garder les trésors et les montagnes ?",
-      "choix": [
-        "Le Dragon",
-        "Le Centaure",
-        "La Sirène",
-        "Le Gobelin"
-      ],
-      "bonne_reponse": 0
-    },
-    {
-      "id": 4,
-      "theme": "Fantasy",
-      "question": "Dans les légendes, quelle arme est souvent associée au roi Arthur ?",
-      "choix": [
-        "Gungnir",
-        "Excalibur",
-        "Mjölnir",
-        "Durandal"
-      ],
-      "bonne_reponse": 1
-    },
-    {
-      "id": 5,
-      "theme": "Fantasy",
-      "question": "Quelle race fantastique est généralement associée aux forêts, à la longévité et au tir à l'arc ?",
-      "choix": [
-        "Les Nains",
-        "Les Orcs",
-        "Les Elfes",
-        "Les Trolls"
-      ],
-      "bonne_reponse": 2
-    },
-
-    {
-      "id": 6,
-      "theme": "Magie",
-      "question": "Quel élément est généralement associé aux sorts de pyromancie ?",
-      "choix": [
-        "L'Eau",
-        "Le Feu",
-        "La Terre",
-        "Le Vent"
-      ],
-      "bonne_reponse": 1
-    },
-    {
-      "id": 7,
-      "theme": "Magie",
-      "question": "Comment appelle-t-on un objet magique renfermant une partie de l'âme d'un sorcier ?",
-      "choix": [
-        "Un grimoire",
-        "Un talisman",
-        "Un horcruxe",
-        "Un sceptre"
-      ],
-      "bonne_reponse": 2
-    },
-    {
-      "id": 8,
-      "theme": "Magie",
-      "question": "Quel objet utilise traditionnellement un magicien pour canaliser sa magie ?",
-      "choix": [
-        "Une baguette",
-        "Un bouclier",
-        "Une boussole",
-        "Une lanterne"
-      ],
-      "bonne_reponse": 0
-    },
-    {
-      "id": 9,
-      "theme": "Magie",
-      "question": "Quel terme désigne l'art de transformer une matière en une autre dans les traditions magiques ?",
-      "choix": [
-        "La Divination",
-        "La Nécromancie",
-        "La Télékinésie",
-        "L'Alchimie"
-      ],
-      "bonne_reponse": 3
-    },
-    {
-      "id": 10,
-      "theme": "Magie",
-      "question": "Quel est le nom de la magie permettant de prédire l'avenir ?",
-      "choix": [
-        "L'Illusion",
-        "La Divination",
-        "L'Invocation",
-        "La Transmutation"
-      ],
-      "bonne_reponse": 1
-    },
-
-    {
-      "id": 11,
-      "theme": "Jeux vidéo",
-      "question": "Dans The Legend of Zelda, quel est le nom du héros principal ?",
-      "choix": [
-        "Zelda",
-        "Ganondorf",
-        "Link",
-        "Epona"
-      ],
-      "bonne_reponse": 2
-    },
-    {
-      "id": 12,
-      "theme": "Jeux vidéo",
-      "question": "Dans Dark Souls, quelle caractéristique permet principalement d'augmenter les points de vie ?",
-      "choix": [
-        "La Vigueur",
-        "La Force",
-        "La Foi",
-        "La Chance"
-      ],
-      "bonne_reponse": 0
-    },
-    {
-      "id": 13,
-      "theme": "Jeux vidéo",
-      "question": "Quel studio est à l'origine de la série The Witcher ?",
-      "choix": [
-        "Ubisoft",
-        "CD Projekt Red",
-        "FromSoftware",
-        "Rockstar Games"
-      ],
-      "bonne_reponse": 1
-    },
-    {
-      "id": 14,
-      "theme": "Jeux vidéo",
-      "question": "Dans Minecraft, quel matériau est nécessaire pour fabriquer une table d'enchantement ?",
-      "choix": [
-        "Du fer",
-        "De l'or",
-        "Du diamant",
-        "Du cuivre"
-      ],
-      "bonne_reponse": 2
-    },
-    {
-      "id": 15,
-      "theme": "Jeux vidéo",
-      "question": "Dans God of War, quel est le nom du fils de Kratos dans les jeux nordiques ?",
-      "choix": [
-        "Baldur",
-        "Mimir",
-        "Thor",
-        "Atreus"
-      ],
-      "bonne_reponse": 3
-    },
-
-    {
-      "id": 16,
-      "theme": "Coding",
-      "question": "Quel langage est principalement utilisé pour développer des applications Android natives ?",
-      "choix": [
-        "Kotlin",
-        "HTML",
-        "SQL",
-        "CSS"
-      ],
-      "bonne_reponse": 0
-    },
-    {
-      "id": 17,
-      "theme": "Coding",
-      "question": "En Java, quel mot-clé permet de créer une nouvelle instance d'une classe ?",
-      "choix": [
-        "class",
-        "new",
-        "static",
-        "return"
-      ],
-      "bonne_reponse": 1
-    },
-    {
-      "id": 18,
-      "theme": "Coding",
-      "question": "Que signifie HTML ?",
-      "choix": [
-        "High Text Machine Language",
-        "Hyper Tool Markup Language",
-        "HyperText Markup Language",
-        "Home Text Modern Language"
-      ],
-      "bonne_reponse": 2
-    },
-    {
-      "id": 19,
-      "theme": "Coding",
-      "question": "Quel symbole est utilisé pour commencer un commentaire sur une seule ligne en Java ?",
-      "choix": [
-        "##",
-        "<!--",
-        "**",
-        "//"
-      ],
-      "bonne_reponse": 3
-    },
-    {
-      "id": 20,
-      "theme": "Coding",
-      "question": "Quel est le résultat de cette expression en Java : 5 + 3 * 2 ?",
-      "choix": [
-        "16",
-        "11",
-        "13",
-        "10"
-      ],
-      "bonne_reponse": 1
-    }
-  ]
 }

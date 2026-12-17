@@ -33,7 +33,7 @@ taille = Vector2(260, 90)
 
 [node name="PnjSoa" parent="." unique_id=607475783 instance=ExtResource("3")]
 position = Vector2(380, 300)
-nom_affiche = "Soa"
+nom_affiche = "Le chevalier"
 dialogue_id = "riviere_soa"
 dialogue_apres = "riviere_soa_apres"
 drapeau_apres = "minijeu_tri_riviere_reussi"
