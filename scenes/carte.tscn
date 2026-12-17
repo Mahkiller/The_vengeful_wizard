@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://diee2iq7d7s6v" path="res://scripts/lieu.gd" id="1"]
 [ext_resource type="PackedScene" uid="uid://3kctj2cwtcql" path="res://scenes/joueur.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://4o8x5pmxvd74" path="res://images/image_carte/carte.jpeg" id="2_datav"]
 [ext_resource type="PackedScene" uid="uid://dandx3qjc78i7" path="res://scenes/sortie.tscn" id="3"]
 
 [node name="Carte" type="Node2D" unique_id=496706240]
@@ -10,6 +11,11 @@ nom_lieu = "carte"
 titre = "La carte"
 couleur_fond = Color(0.953, 0.937, 0.902, 1)
 dialogue_arrivee = "carte_intro"
+
+[node name="Fond" type="Sprite2D" parent="." unique_id=1017681736]
+position = Vector2(640, 360)
+scale = Vector2(0.952, 0.952)
+texture = ExtResource("2_datav")
 
 [node name="Depart" type="Marker2D" parent="." unique_id=657402214]
 position = Vector2(640, 600)
