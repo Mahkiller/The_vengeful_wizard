@@ -1,41 +1,54 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene format=3 uid="uid://dhb500e2xmsvl"]
 
-[ext_resource type="Script" path="res://scripts/lieu.gd" id="1"]
-[ext_resource type="PackedScene" path="res://scenes/joueur.tscn" id="2"]
-[ext_resource type="PackedScene" path="res://scenes/pnj.tscn" id="3"]
-[ext_resource type="PackedScene" path="res://scenes/sortie.tscn" id="4"]
-[ext_resource type="PackedScene" path="res://scenes/borne.tscn" id="5"]
+[ext_resource type="Script" uid="uid://diee2iq7d7s6v" path="res://scripts/lieu.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://3kctj2cwtcql" path="res://scenes/joueur.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://cbmfpa14tdk17" path="res://images/images_fond_et_artefact/foret_enchantee.jpeg" id="2_ojbia"]
+[ext_resource type="PackedScene" uid="uid://bd4gktl3ux0t3" path="res://scenes/pnj.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://dandx3qjc78i7" path="res://scenes/sortie.tscn" id="4"]
+[ext_resource type="Texture2D" uid="uid://ccfelsmvfs221" path="res://images/images_perso/evil.png" id="4_3705n"]
+[ext_resource type="PackedScene" uid="uid://bgiw5uffx85yw" path="res://scenes/borne.tscn" id="5"]
 
-[node name="LieuColline" type="Node2D"]
+[node name="LieuColline" type="Node2D" unique_id=613158154]
 script = ExtResource("1")
 nom_lieu = "colline"
 titre = "La colline"
 couleur_fond = Color(0.882, 0.922, 0.796, 1)
 dialogue_arrivee = "colline_arrivee"
-minijeu_scene = "res://scenes/minijeux/minijeu_tri.tscn"
+minijeu_scene = "uid://trqsgq65ji6x"
 minijeu_nom = "tri_colline"
 
-[node name="Depart" type="Marker2D" parent="."]
+[node name="Depart" type="Marker2D" parent="." unique_id=456318989]
 position = Vector2(640, 540)
 
-[node name="Retour" parent="." instance=ExtResource("4")]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=466798740]
+position = Vector2(640, 359.78125)
+scale = Vector2(0.95833325, 0.96354175)
+texture = ExtResource("2_ojbia")
+
+[node name="Retour" parent="." unique_id=1963413605 instance=ExtResource("4")]
 position = Vector2(640, 664)
 destination = "res://scenes/carte.tscn"
 point_arrivee = "DepuisColline"
 libelle = "Retour à la carte"
 taille = Vector2(260, 90)
 
-[node name="PnjTojo" parent="." instance=ExtResource("3")]
-position = Vector2(380, 300)
+[node name="PnjTojo" parent="." unique_id=656876694 instance=ExtResource("3")]
+position = Vector2(374, 300)
 nom_affiche = "Tojo"
 dialogue_id = "colline_tojo"
 dialogue_apres = "colline_tojo_apres"
 drapeau_apres = "minijeu_tri_colline_reussi"
 couleur = Color(0.478, 0.306, 0.671, 1)
 
-[node name="Borne" parent="." instance=ExtResource("5")]
-position = Vector2(920, 300)
-libelle = "Défi"
+[node name="Sprite2D" parent="PnjTojo" index="0" unique_id=1176498410]
+position = Vector2(5.0000076, -7.9999914)
+scale = Vector2(0.5229344, 0.52293444)
+texture = ExtResource("4_3705n")
 
-[node name="Joueur" parent="." instance=ExtResource("2")]
+[node name="Borne" parent="." unique_id=43722549 instance=ExtResource("5")]
+position = Vector2(1078, 360)
+
+[node name="Joueur" parent="." unique_id=770103445 instance=ExtResource("2")]
 position = Vector2(640, 540)
+
+[editable path="PnjTojo"]

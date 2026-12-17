@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cyr0tpe7r61hq"]
+
+[ext_resource type="Script" uid="uid://dlxq4ay2nbm3p" path="res://scripts/minijeu_quizz.gd" id="1_vei65"]
+[ext_resource type="Texture2D" uid="uid://bwn1gff7giw88" path="res://images/images_fond_et_artefact/chateau.png" id="2_vei65"]
+[ext_resource type="PackedScene" uid="uid://3kctj2cwtcql" path="res://scenes/joueur.tscn" id="3_654u7"]
+[ext_resource type="PackedScene" uid="uid://bd4gktl3ux0t3" path="res://scenes/pnj.tscn" id="4_8esu4"]
+[ext_resource type="Texture2D" uid="uid://bl8bgjpqfvhi3" path="res://images/images_perso/chevalier.png" id="5_n1v02"]
+
+[node name="minijeu_quizz" type="Node2D" unique_id=1583712305]
+script = ExtResource("1_vei65")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=359758717]
+position = Vector2(645, 363)
+texture = ExtResource("2_vei65")
+
+[node name="Joueur" parent="." unique_id=1566621886 instance=ExtResource("3_654u7")]
+position = Vector2(633, 653)
+
+[node name="Pnj" parent="." unique_id=633985500 instance=ExtResource("4_8esu4")]
+position = Vector2(642, 202)
+
+[node name="Sprite2D" parent="Pnj" index="0" unique_id=1176498410]
+texture = ExtResource("5_n1v02")
+
+[editable path="Pnj"]

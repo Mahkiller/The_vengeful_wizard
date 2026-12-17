@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d26vhqtem6tek"]
+
+[ext_resource type="Script" uid="uid://d2v3jx22n8tux" path="res://scripts/labyrinthe.gd" id="1_mylkg"]
+[ext_resource type="PackedScene" uid="uid://3kctj2cwtcql" path="res://scenes/joueur.tscn" id="3_2bu51"]
+[ext_resource type="Texture2D" uid="uid://bgwexaxec21bo" path="res://images/images_fond_et_artefact/labyrinthe.jpeg" id="3_7v3i7"]
+[ext_resource type="Texture2D" uid="uid://cxtias2bi1dg" path="res://images/images_fond_et_artefact/labyrinthe_masque.png" id="4_7v3i7"]
+
+[node name="Minijeu_labyrinthe" type="Node2D" unique_id=1878147624]
+script = ExtResource("1_mylkg")
+
+[node name="Masque" type="Sprite2D" parent="." unique_id=652349458]
+position = Vector2(647, 382)
+texture = ExtResource("4_7v3i7")
+
+[node name="Fond" type="Sprite2D" parent="." unique_id=437592861]
+position = Vector2(648, 381)
+texture = ExtResource("3_7v3i7")
+metadata/_edit_group_ = true
+
+[node name="Joueur" parent="." unique_id=1566621886 instance=ExtResource("3_2bu51")]
+position = Vector2(-15, 333)

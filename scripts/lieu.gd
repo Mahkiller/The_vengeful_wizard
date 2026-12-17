@@ -38,19 +38,18 @@ func _ready() -> void:
 
 
 func _sequence_arrivee() -> void:
-	# Attend la fin du fondu d'ouverture avant de commencer.
+	
 	await get_tree().process_frame
 	while Transition.occupe:
 		await get_tree().process_frame
 	if dialogue_arrivee != "" and not GameState.a_drapeau("vu_" + nom_lieu):
 		GameState.poser_drapeau("vu_" + nom_lieu)
 		await Dialogue.jouer(dialogue_arrivee)
-	if minijeu_scene != "" and not GameState.minijeu_tente(minijeu_nom):
-		lancer_minijeu()
 
 
 ## Lance le minijeu du lieu (appelée à l'arrivée ou par la borne).
 func lancer_minijeu() -> void:
+	print("lancer_minijeu appelé | scène = '", minijeu_scene, "' | dialogue actif = ", Dialogue.actif, " | transition occupée = ", Transition.occupe)
 	if minijeu_scene == "" or Dialogue.actif or Transition.occupe:
 		return
 	if GameState.minijeu_reussi(minijeu_nom):
@@ -59,6 +58,7 @@ func lancer_minijeu() -> void:
 	GameState.minijeu_en_cours = minijeu_nom
 	GameState.lieu_retour = scene_file_path
 	Transition.aller_vers(minijeu_scene)
+
 
 
 func _placer_joueur() -> void:
