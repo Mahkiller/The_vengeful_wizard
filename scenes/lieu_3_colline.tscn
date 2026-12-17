@@ -11,7 +11,7 @@
 [node name="LieuColline" type="Node2D" unique_id=613158154]
 script = ExtResource("1")
 nom_lieu = "colline"
-titre = "La colline"
+titre = "La forêt des Ténèbres"
 couleur_fond = Color(0.882, 0.922, 0.796, 1)
 dialogue_arrivee = "colline_arrivee"
 minijeu_scene = "uid://trqsgq65ji6x"
@@ -34,7 +34,7 @@ taille = Vector2(260, 90)
 
 [node name="PnjTojo" parent="." unique_id=656876694 instance=ExtResource("3")]
 position = Vector2(374, 300)
-nom_affiche = "Tojo"
+nom_affiche = "Varak"
 dialogue_id = "colline_tojo"
 dialogue_apres = "colline_tojo_apres"
 drapeau_apres = "minijeu_tri_colline_reussi"

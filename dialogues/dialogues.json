@@ -282,27 +282,43 @@
   "colline_arrivee": {
     "nom": "Narrateur",
     "lignes": [
-      "Gary gravit une colline balayée par le vent, offrant une vue imprenable sur Indeval.",
-      "Au sommet, un vieil homme observe l'horizon.",
-      "Il se retourne à l'approche de Gary."
+      "Après avoir récupéré deux de ses anciens artefacts, Gary poursuit sa quête à la recherche du dernier.",
+      "Son voyage le mène jusqu'à la mystérieuse Forêt des Ténèbres, un lieu redouté où la lumière du jour peine à percer l'épais feuillage.",
+      "C'est au cœur de cette forêt que réside Varak le Terrible.",
+      "Réputé pour sa cruauté et son absence totale de pitié, Varak est un puissant magicien et l'un des plus fervents admirateurs de Voldax.",
+      "Gary sait que cette confrontation sera différente des précédentes.",
+      "Il devra affronter un véritable adversaire."
     ]
   },
 
   "colline_tojo": {
-    "nom": "Tojo",
+    "nom": "",
     "lignes": [
-      "Ah, un nouveau visage par ici ! Cela faisait longtemps.",
-      "Je collectionne des objets rares, mais j'ai du mal à les classer.",
-      "Tu as l'air capable. Pourrais-tu m'aider ?"
+      "Varak : Mais qui voilà ! Le célèbre Gary en personne.",
+      "Varak : Je dois avouer que ta visite est une véritable surprise.",
+      "Gary : Épargne-moi tes salutations, Varak. Nous nous connaissons depuis bien trop longtemps pour ces politesses.",
+      "Varak : Il est vrai que nos chemins ne se sont jamais croisés dans la plus grande amitié.",
+      "Varak : Pourtant, je me dois de témoigner un certain respect à celui que mon maître considère comme son égal.",
+      "Gary : Je ne suis pas venu ici pour recevoir tes compliments. Je suis venu reprendre ce qui m'appartient.",
+      "Varak : Je m'en doutais. Mais sache une chose, Gary : tu ne repartiras pas vivant d'ici.",
+      "Varak : Ce combat sera une confrontation digne des légendes. À son terme, un seul d'entre nous se tiendra encore debout.",
+      "Gary : Alors prépare-toi, Varak. Car ce sera moi qui quitterai cette forêt vivant.",
+      "Varak : Quelle arrogance ! Tu as peut-être autrefois été un grand magicien, mais aujourd'hui tu n'es plus que l'ombre de celui que tu étais.",
+      "Varak : Voyons si ton courage est à la hauteur de tes paroles !",
+      "Narrateur : Les deux magiciens se mettent en position. Une puissante énergie magique commence à envahir la forêt.",
+      "Narrateur : Le duel pour le dernier artefact vient de commencer."
     ]
   },
 
   "colline_tojo_apres": {
-    "nom": "Tojo",
+    "nom": "",
     "lignes": [
-      "Remarquable ! Tu as fait ça avec une aisance déconcertante.",
-      "Voilà ta récompense, tu la mérites amplement.",
-      "Reviens me voir quand tu veux, voyageur."
+      "Narrateur : Varak s'effondre, vaincu.",
+      "Gary : C'est fini, Varak. Tu aurais dû rester à l'écart de mes affaires.",
+      "Varak : Tu... tu es plus fort que je ne le pensais. Voldax sera surpris.",
+      "Gary : Dis-lui que je viens. Et que cette fois, rien ne m'arrêtera.",
+      "Narrateur : Le dernier artefact se matérialise devant Gary, vibrant d'une énergie ancienne.",
+      "Gary : Enfin. Ma puissance est restaurée. Voldax... notre compte n'est pas encore réglé."
     ]
   }
 }
