@@ -1,0 +1,80 @@
+============================================================
+CREDITS - The_vengeful_wizard ,jeu en vue de dessus en Godot
+============================================================
+
+Ce fichier liste toutes les ressources externes utilisees dans
+le jeu (sons, images, polices). 
+
+------------------------------------------------------------
+1. SONS
+------------------------------------------------------------
+
+1.1 Musiques d'ambiance et de combat
+
+- fondgeneral.mp3 | Fond general | "Game Setting Fantasy"
+  Source : Pixabay
+  Lien : [https://pixabay.com/music/main-title-game-setting-fantasy-141319/]
+
+- labyrinthe.mp3 | Labyrinthe | "The Last Subway Train"
+  Source : otomusu
+  Lien : [https://www.otomusu.com/en/music/%E5%9C%B0%E4%B8%8B%E9%89%84%E3%81%AE%E6%9C%80%E7%B5%82%E9%9B%BB%E8%BB%8A/]
+
+- donjon.mp3 | Donjon | "Track 04"
+  Source : Eliegs
+  Lien : [https://eliegs.com/p/gothic-battle-orchestral-music/]
+
+- final_confrontation.mp3 | Combat final | "Final Confrontation"
+  Source : OpenGameArt
+  Lien : [https://opengameart.org/content/final-confrontation]
+
+- esquive.mp3 | Defi 3 - Esquive et contre-attaque
+  | "Fantasy War Epic Music Loop"
+  Source : Pixabay
+  Lien : [https://pixabay.com/music/main-title-fantasy-war-epic-music-loop-289669/]
+
+1.2 Effets sonores
+
+- artefacts.mp3 | Recuperation des artefacts
+  | "Fantasy Flute Stinger Magical RPG Forest Victory"
+  Source : Pixabay
+  Lien : [https://pixabay.com/sound-effects/musical-fantasy-flute-stinger-magical-rpg-forest-victory-610812/]
+
+- losetrumpet.mp3 | Defaite | "Lose Trumpet"
+  Source : OpenGameArt
+  Lien : [https://opengameart.org/content/game-over-trumpet-sfx]
+
+- victoiredefi.mp3 | Victoire lors des defis | "You Win Sequence 2"
+  Source : Pixabay
+  Lien : [https://pixabay.com/sound-effects/musical-you-win-sequence-2-183949/]
+
+- dialogues.mp3 | Apparition des dialogues | "Pop Click"
+  Source : Pixabay
+  Lien : [https://pixabay.com/sound-effects/film-special-effects-pop-click-312649/]
+
+- quizzcorrect.mp3 | Bonne reponse au quiz | "SE Quiz Correct"
+  Source : Frema
+  Lien : [https://frema.itlibra.com/en/asset/se-quiz-correct]
+
+- quizzincorrect.mp3 | Mauvaise reponse au quiz | "Wrong"
+  Source : Pixabay
+  Lien : [https://pixabay.com/sound-effects/film-special-effects-wrong-47985/]
+
+
+------------------------------------------------------------
+2. IMAGES
+------------------------------------------------------------
+Tout les images utiliser on ete pris sur pinterest(https://www.pinterest.com/)
+modifier avec nano banana 3 utiliser par gemini pour que les images soi vue de dessus avec divers 
+postures
+
+------------------------------------------------------------
+3. POLICES
+------------------------------------------------------------
+
+- [Atkinson_Hyperlegible] | [utilisation : Titres]
+- [MedievalSharp] | [utilisation : Textes et dialogues]
+  Source : [Google Fonts]
+  Lien : [https://fonts.google.com/]
+  Licence : [Open Font License (OFL)]
+
+
