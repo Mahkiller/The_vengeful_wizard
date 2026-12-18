@@ -2,323 +2,121 @@
   "_PARTIE_1": "========== DEFI 1 : LE GARDIEN DU LABYRINTHE ==========",
 
   "carte_intro": {
-    "nom": "Narrateur",
     "lignes": [
-      "Bienvenue dans les terres mystiques d'Indeval.",
-      "Vous incarnez Gary, un puissant magicien autrefois trahi par son frère d'armes, Voldax.",
-      "Déplacez-vous avec les flèches ou ZQSD. Appuyez sur E pour parler ou interagir.",
-      "Votre quête commence devant un ancien sanctuaire. Retrouvez vos pouvoirs perdus !"
+      { "nom": "Narrateur", "texte": "Bienvenue dans les terres mystiques d'Indeval." },
+      { "nom": "Narrateur", "texte": "Vous incarnez Gary, un puissant magicien autrefois trahi par son frère d'armes, Voldax." },
+      { "nom": "Narrateur", "texte": "Déplacez-vous avec les flèches ou ZQSD. Appuyez sur E pour parler ou interagir." },
+      { "nom": "Narrateur", "texte": "Votre quête commence ici. Retrouvez vos pouvoirs perdus !" }
     ]
   },
-
-  "sanctuaire_arrivee": {
-    "nom": "Narrateur",
-    "lignes": [
-      "Après plusieurs jours de voyage, Gary atteint les vestiges d'un ancien sanctuaire.",
-      "Un immense portail de pierre se dresse devant lui, couvert de runes anciennes.",
-      "Un mystérieux elfe semble attendre son arrivée."
-    ]
-  },
-
-  "sanctuaire_lumis": {
-    "nom": "Lumis",
-    "lignes": [
-      "Salutations, noble magicien. Que les bénédictions de la Mère Nature accompagnent votre voyage.",
-      "Je me nomme Lumis, gardien de ce sanctuaire et humble serviteur du seigneur Voldax."
-    ]
-  },
-
-  "sanctuaire_gary": {
-    "nom": "Gary",
-    "lignes": [
-      "Voldax... Ainsi, son influence s'étend jusque dans ces terres.",
-      "Es-tu ici pour m'empêcher de récupérer ce qui m'appartient ?"
-    ]
-  },
-
-  "sanctuaire_lumis_test": {
-    "nom": "Lumis",
-    "lignes": [
-      "Nullement, noble magicien. Je suis ici pour vous soumettre à une épreuve.",
-      "L'artefact que vous recherchez repose au cœur de ce labyrinthe.",
-      "Si vous souhaitez retrouver vos pouvoirs, vous devrez prouver que vous êtes digne de les posséder à nouveau."
-    ]
-  },
-
-  "sanctuaire_gary_doute": {
-    "nom": "Gary",
-    "lignes": [
-      "Et pourquoi devrais-je croire un serviteur de Voldax ?",
-      "Rien ne me garantit que ce portail ne dissimule pas un piège."
-    ]
-  },
-
-  "sanctuaire_lumis_serment": {
-    "nom": "Lumis",
-    "lignes": [
-      "Votre méfiance est légitime, magicien.",
-      "Je vous donne ma parole, sur mon nom et sur l'Arbre-Monde lui-même : je n'interviendrai en aucune manière dans votre épreuve.",
-      "Que les racines de l'Arbre-Monde guident vos pas et que la lumière de la Mère Nature éclaire votre chemin.",
-      "Franchissez ce portail. Votre destinée vous attend de l'autre côté."
-    ]
-  },
-
-  "sanctuaire_gary_depart": {
-    "nom": "Gary",
-    "lignes": [
-      "Très bien. J'espère simplement que ton seigneur n'aura pas à regretter de m'avoir laissé passer.",
-      "Mon pouvoir m'a été arraché, mais ma volonté demeure intacte.",
-      "Voldax... Je reviendrai."
-    ]
-  },
-
-  "labyrinthe_arrivee": {
-    "nom": "Narrateur",
-    "lignes": [
-      "Gary franchit le portail et pénètre dans un ancien labyrinthe oublié.",
-      "Les murs sont couverts de runes mystérieuses et d'anciennes inscriptions.",
-      "Au plus profond de ce lieu repose le premier artefact perdu."
-    ]
-  },
-
-  "labyrinthe_defi": {
-    "nom": "Narrateur",
-    "lignes": [
-      "Le labyrinthe est protégé par une ancienne magie.",
-      "Pour atteindre l'artefact, Gary devra surmonter les épreuves qui lui barrent la route."
-    ]
-  },
-
-  "labyrinthe_reussite": {
-    "nom": "Narrateur",
-    "lignes": [
-      "Les anciennes protections s'effondrent.",
-      "Au centre d'une salle oubliée, Gary découvre son premier artefact.",
-      "Une énergie magique familière commence à rayonner autour de lui."
-    ],
-    "donne_objet": "Premier artefact"
-  },
-
-  "labyrinthe_fin": {
-    "nom": "Gary",
-    "lignes": [
-      "Enfin... Je sens à nouveau cette énergie.",
-      "Ce n'est que le début. Chaque artefact me rapprochera de mon ancienne puissance.",
-      "Voldax, prépare-toi. Notre prochaine rencontre sera bien différente."
-    ],
-    "pose_drapeau": "partie_1_terminee"
-  },
-
-  "_PARTIE_2": "========== DEFI 2 : LE CHEVALIER ET SES ENIGMES ==========",
-
-  "chevalier_arrivee": {
-    "nom": "Narrateur",
-    "lignes": [
-      "Après avoir récupéré son premier artefact, Gary reprend sa route vers les terres oubliées d'Indeval.",
-      "Son voyage le conduit jusqu'à un territoire désertique, où les ruines d'une ancienne civilisation reposent sous le sable.",
-      "Au milieu de ces vestiges se dresse un immense château.",
-      "À son entrée se tient un chevalier imposant, gardien du second artefact."
-    ]
-  },
-
-  "chevalier_rencontre": {
-    "nom": "Le chevalier",
-    "lignes": [
-      "Qui ose s'approcher de ces lieux ? Déclare ton identité, étranger !"
-    ]
-  },
-
-  "chevalier_gary": {
-    "nom": "Gary",
-    "lignes": [
-      "Je suis ici pour récupérer ce qui m'appartient."
-    ]
-  },
-
-  "chevalier_question": {
-    "nom": "Le chevalier",
-    "lignes": [
-      "Ce qui t'appartient, dis-tu ? De quoi parles-tu, aventurier ?"
-    ]
-  },
-
-  "chevalier_gary_reponse": {
-    "nom": "Gary",
-    "lignes": [
-      "Je sais que tu travailles pour ce monstre de Voldax.",
-      "Et je sais également que l'un de mes artefacts est scellé ici."
-    ]
-  },
-
-  "chevalier_reconnaissance": {
-    "nom": "Le chevalier",
-    "lignes": [
-      "Voldax... Ainsi, tu connais mon maître.",
-      "Attends... Serais-tu Gary, son ancien et plus fidèle compagnon d'armes ?"
-    ]
-  },
-
-  "chevalier_gary_identite": {
-    "nom": "Gary",
-    "lignes": [
-      "Lui-même. Et je suis venu reprendre mes pouvoirs."
-    ]
-  },
-
-  "chevalier_defi": {
-    "nom": "Le chevalier",
-    "lignes": [
-      "Voilà qui est inattendu ! L'ancien compagnon de mon maître vient réclamer ce qu'il a perdu.",
-      "Soit ! Puisque tu prétends être digne de retrouver ta puissance, je vais te soumettre à une épreuve.",
-      "Je vais te poser quelques énigmes. Tu devras répondre correctement à la plupart d'entre elles.",
-      "Une seule erreur suffira à prouver que tu n'es pas digne de cet artefact."
-    ]
-  },
-
-  "chevalier_gary_defi": {
-    "nom": "Gary",
-    "lignes": [
-      "Des énigmes, dis-tu ? Voilà un défi bien modeste.",
-      "Je suis prêt. Que ton épreuve commence !"
-    ]
-  },
-
-  "chevalier_fin_dialogue": {
-    "nom": "Le chevalier",
-    "lignes": [
-      "Ne te montre pas trop présomptueux, Gary.",
-      "La force ne te sera d'aucune utilité ici.",
-      "Seule ta sagesse pourra te conduire jusqu'à ton précieux artefact..."
-    ]
-  },
-
-  "quizz_chevalier": {
-    "nom": "Le chevalier",
-    "lignes": [
-      "Halte-là, aventurier ! Nul ne franchit ces portes sans avoir prouvé sa sagesse.",
-      "Je vais te soumettre à quatre questions. Réponds correctement à au moins trois d'entre elles.",
-      "Elles porteront sur différents domaines : fantaisie, magie, culture vidéoludique et programmation.",
-      "Réfléchis bien... chaque réponse compte. Que l'épreuve commence !"
-    ]
-  },
-
-  "_LIEUX": "========== DIALOGUES DES LIEUX ==========",
 
   "marche_arrivee": {
-    "nom": "Narrateur",
     "lignes": [
-      "Après plusieurs jours de voyage, Gary atteint les vestiges d'un ancien sanctuaire.",
-      "Un immense portail de pierre se dresse devant lui, couvert de runes anciennes.",
-      "Un mystérieux elfe semble attendre son arrivée."
+      { "nom": "Narrateur", "texte": "Gary arrive aux abords d'un ancien sanctuaire oublié." },
+      { "nom": "Narrateur", "texte": "Un immense portail de pierre se dresse devant lui, couvert de runes millénaires." },
+      { "nom": "Narrateur", "texte": "Un elfe mystérieux semble l'attendre." }
     ]
   },
 
   "marche_rado": {
-    "nom": "",
     "lignes": [
-      "Lumis : Salutations, noble magicien. Que les bénédictions de la Mère Nature accompagnent votre voyage.",
-      "Lumis : Je me nomme Lumis, gardien de ce sanctuaire et humble serviteur du seigneur Voldax.",
-      "Gary : Voldax... Ainsi, son influence s'étend jusque dans ces terres. Es-tu ici pour m'empêcher de récupérer ce qui m'appartient ?",
-      "Lumis : Nullement, noble magicien. Je suis ici pour vous soumettre à une épreuve.",
-      "Lumis : L'artefact que vous recherchez repose au cœur de ce labyrinthe.",
-      "Lumis : Si vous souhaitez retrouver vos pouvoirs, vous devrez prouver que vous êtes digne de les posséder à nouveau.",
-      "Gary : Et pourquoi devrais-je croire un serviteur de Voldax ? Rien ne me garantit que ce portail ne dissimule pas un piège.",
-      "Lumis : Votre méfiance est légitime, magicien. Je vous donne ma parole, sur mon nom et sur l'Arbre-Monde lui-même.",
-      "Lumis : Je n'interviendrai en aucune manière dans votre épreuve. Que les racines de l'Arbre-Monde guident vos pas.",
-      "Lumis : Franchissez ce portail jusqu'à la borne. Votre destinée vous attend de l'autre côté."
+      { "nom": "Lumis", "texte": "Salutations, noble magicien. Que les bénédictions de la Mère Nature accompagnent votre voyage." },
+      { "nom": "Lumis", "texte": "Je me nomme Lumis, gardien de ce sanctuaire et serviteur du seigneur Voldax." },
+      { "nom": "Gary",  "texte": "Voldax... Son influence s'étend donc jusque dans ces terres. Es-tu là pour m'empêcher de récupérer ce qui m'appartient ?" },
+      { "nom": "Lumis", "texte": "Nullement. Je suis ici pour vous soumettre à une épreuve. L'artefact que vous cherchez repose au cœur de ce labyrinthe." },
+      { "nom": "Lumis", "texte": "Si vous souhaitez retrouver vos pouvoirs, vous devrez prouver que vous en êtes digne." },
+      { "nom": "Gary",  "texte": "Et pourquoi ferais-je confiance à un serviteur de Voldax ? Rien ne me garantit que ce n'est pas un piège." },
+      { "nom": "Lumis", "texte": "Votre méfiance est légitime. Je vous donne ma parole sur l'Arbre-Monde lui-même : je n'interviendrai en aucune façon." },
+      { "nom": "Lumis", "texte": "Franchissez ce portail jusqu'à la borne. Votre destinée vous attend de l'autre côté." },
+      { "nom": "Gary",  "texte": "Très bien. Mais si c'est un piège, tu le regretteras." }
     ]
   },
 
   "marche_rado_apres": {
-    "nom": "",
     "lignes": [
-      "Lumis : Vous avez traversé le labyrinthe... impressionnant.",
-      "Gary : Enfin... Je sens à nouveau cette énergie. Ce n'est que le début.",
-      "Gary : Chaque artefact me rapprochera de mon ancienne puissance.",
-      "Lumis : L'artefact est vôtre, magicien. Vous l'avez mérité.",
-      "Lumis : Que l'Arbre-Monde guide vos pas vers la prochaine épreuve.",
-      "Gary : Voldax, prépare-toi. Notre prochaine rencontre sera bien différente."
+      { "nom": "Lumis", "texte": "Vous avez traversé le labyrinthe... Je dois admettre que c'est impressionnant." },
+      { "nom": "Gary",  "texte": "Je sens à nouveau cette énergie. C'est un début." },
+      { "nom": "Lumis", "texte": "L'artefact est vôtre, magicien. Vous l'avez amplement mérité." },
+      { "nom": "Gary",  "texte": "Voldax, prépare-toi. Notre prochaine rencontre sera bien différente." },
+      { "nom": "Lumis", "texte": "Que l'Arbre-Monde guide vos pas vers les prochaines épreuves." }
     ]
   },
 
+  "_PARTIE_2": "========== DEFI 2 : ARTURITE ET SES ENIGMES ==========",
+
   "riviere_arrivee": {
-    "nom": "Narrateur",
     "lignes": [
-      "Gary franchit les grandes portes d'un château imposant aux tours sombres.",
-      "Les couloirs de pierre résonnent de ses pas.",
-      "Au centre de la cour, un chevalier en armure l'attend, immobile."
+      { "nom": "Narrateur", "texte": "Gary franchit les grandes portes d'un château aux tours sombres." },
+      { "nom": "Narrateur", "texte": "Le silence de pierre résonne à chacun de ses pas." },
+      { "nom": "Narrateur", "texte": "Au centre de la cour intérieure, un chevalier en armure l'attend, immobile." }
     ]
   },
 
   "riviere_soa": {
-    "nom": "",
     "lignes": [
-      "Le chevalier : Qui ose s'approcher de ces lieux ? Déclare ton identité, étranger !",
-      "Gary : Je suis ici pour récupérer ce qui m'appartient.",
-      "Le chevalier : Ce qui t'appartient, dis-tu ? De quoi parles-tu, aventurier ?",
-      "Gary : Je sais que tu travailles pour ce monstre de Voldax. Et je sais également que l'un de mes artefacts est scellé ici.",
-      "Le chevalier : Voldax... Ainsi, tu connais mon maître. Attends... Serais-tu Gary, son ancien compagnon d'armes ?",
-      "Gary : Lui-même. Et je suis venu reprendre mes pouvoirs.",
-      "Le chevalier : Voilà qui est inattendu ! L'ancien compagnon de mon maître vient réclamer ce qu'il a perdu.",
-      "Le chevalier : Soit ! Puisque tu prétends être digne de retrouver ta puissance, je vais te soumettre à une épreuve.",
-      "Gary : Je suis prêt. Que ton épreuve commence !",
-      "Le chevalier : Ne te montre pas trop présomptueux, Gary. La force ne te sera d'aucune utilité ici.",
-      "Le chevalier : Va jusqu'à la borne. Seule ta sagesse pourra te conduire jusqu'à ton précieux artefact..."
+      { "nom": "Arturite", "texte": "Qui ose s'approcher de ces lieux ? Déclare ton identité, étranger !" },
+      { "nom": "Gary",     "texte": "Je suis venu reprendre ce qui m'appartient." },
+      { "nom": "Arturite", "texte": "Ce qui t'appartient ? Parle clairement, aventurier." },
+      { "nom": "Gary",     "texte": "Tu travailles pour Voldax. Et l'un de mes artefacts est scellé ici." },
+      { "nom": "Arturite", "texte": "Voldax... Tu connais mon maître. Attends — serais-tu Gary, son ancien compagnon d'armes ?" },
+      { "nom": "Gary",     "texte": "Lui-même. Et je suis venu reprendre mes pouvoirs." },
+      { "nom": "Arturite", "texte": "L'ancien compagnon de mon maître vient réclamer ce qu'il a perdu. Soit !" },
+      { "nom": "Arturite", "texte": "Je vais te soumettre à une épreuve de sagesse. Une seule erreur te condamnera." },
+      { "nom": "Gary",     "texte": "Je suis prêt. Que ça commence." },
+      { "nom": "Arturite", "texte": "Ne sois pas présomptueux. Va jusqu'à la borne — seule ta sagesse te conduira à l'artefact." }
     ]
   },
 
   "riviere_soa_apres": {
-    "nom": "",
     "lignes": [
-      "Le chevalier : Tu as surmonté l'épreuve du château. Je n'aurais pas cru cela possible.",
-      "Le chevalier : L'artefact t'appartient désormais, magicien.",
-      "Gary : Un deuxième artefact récupéré. Ma puissance revient peu à peu.",
-      "Gary : Voldax ne pourra pas m'arrêter indéfiniment.",
-      "Le chevalier : Continue ta route, Gary. Voldax ne t'attend pas, mais il sait que tu viens.",
-      "Gary : Qu'il m'attende. Je serai prêt."
+      { "nom": "Arturite", "texte": "Tu as surmonté l'épreuve. Je ne t'aurais pas cru capable d'aller aussi loin." },
+      { "nom": "Gary",     "texte": "Un deuxième artefact. Ma puissance revient." },
+      { "nom": "Arturite", "texte": "Continue ta route, Gary. Voldax sait que tu viens." },
+      { "nom": "Gary",     "texte": "Qu'il m'attende. Je serai prêt." }
     ]
   },
 
-  "colline_arrivee": {
-    "nom": "Narrateur",
+  "quizz_chevalier": {
     "lignes": [
-      "Après avoir récupéré deux de ses anciens artefacts, Gary poursuit sa quête à la recherche du dernier.",
-      "Son voyage le mène jusqu'à la mystérieuse Forêt des Ténèbres, un lieu redouté où la lumière du jour peine à percer l'épais feuillage.",
-      "C'est au cœur de cette forêt que réside Varak le Terrible.",
-      "Réputé pour sa cruauté et son absence totale de pitié, Varak est un puissant magicien et l'un des plus fervents admirateurs de Voldax.",
-      "Gary sait que cette confrontation sera différente des précédentes.",
-      "Il devra affronter un véritable adversaire."
+      { "nom": "Arturite", "texte": "Halte-là ! Nul ne franchit ces portes sans avoir prouvé sa sagesse." },
+      { "nom": "Arturite", "texte": "Je vais te poser quatre questions sur différents domaines : fantaisie, magie, jeux vidéo et programmation." },
+      { "nom": "Arturite", "texte": "Réponds correctement à au moins trois d'entre elles... si tu en es capable." }
+    ]
+  },
+
+  "_PARTIE_3": "========== DEFI 3 : LE DUEL CONTRE VARAK ==========",
+
+  "colline_arrivee": {
+    "lignes": [
+      { "nom": "Narrateur", "texte": "Deux artefacts récupérés. Gary n'a plus qu'un obstacle avant de retrouver sa pleine puissance." },
+      { "nom": "Narrateur", "texte": "Son chemin le mène jusqu'à la Forêt des Ténèbres, un lieu où la lumière du jour peine à traverser l'épais feuillage." },
+      { "nom": "Narrateur", "texte": "C'est ici que réside Varak le Terrible — magicien impitoyable et l'un des plus fervents serviteurs de Voldax." },
+      { "nom": "Narrateur", "texte": "Cette fois, ce ne sera pas une épreuve ni une énigme. Ce sera un duel." }
     ]
   },
 
   "colline_tojo": {
-    "nom": "",
     "lignes": [
-      "Varak : Mais qui voilà ! Le célèbre Gary en personne.",
-      "Varak : Je dois avouer que ta visite est une véritable surprise.",
-      "Gary : Épargne-moi tes salutations, Varak. Nous nous connaissons depuis bien trop longtemps pour ces politesses.",
-      "Varak : Il est vrai que nos chemins ne se sont jamais croisés dans la plus grande amitié.",
-      "Varak : Pourtant, je me dois de témoigner un certain respect à celui que mon maître considère comme son égal.",
-      "Gary : Je ne suis pas venu ici pour recevoir tes compliments. Je suis venu reprendre ce qui m'appartient.",
-      "Varak : Je m'en doutais. Mais sache une chose, Gary : tu ne repartiras pas vivant d'ici.",
-      "Varak : Ce combat sera une confrontation digne des légendes. À son terme, un seul d'entre nous se tiendra encore debout.",
-      "Gary : Alors prépare-toi, Varak. Car ce sera moi qui quitterai cette forêt vivant.",
-      "Varak : Quelle arrogance ! Tu as peut-être autrefois été un grand magicien, mais aujourd'hui tu n'es plus que l'ombre de celui que tu étais.",
-      "Varak : Voyons si ton courage est à la hauteur de tes paroles !",
-      "Narrateur : Les deux magiciens se mettent en position. Une puissante énergie magique commence à envahir la forêt.",
-      "Narrateur : Le duel pour le dernier artefact vient de commencer."
+      { "nom": "Varak", "texte": "Mais qui voilà... Le grand Gary en personne. Je dois admettre que ta visite me surprend." },
+      { "nom": "Gary",  "texte": "Épargne-moi tes salutations, Varak. Nous sommes bien au-delà des politesses." },
+      { "nom": "Varak", "texte": "Toujours aussi direct. Je dois tout de même reconnaître une certaine valeur à celui que mon maître considère comme son égal." },
+      { "nom": "Gary",  "texte": "Je ne suis pas venu chercher des compliments. Je veux mon artefact." },
+      { "nom": "Varak", "texte": "Je m'en doutais. Mais sache que tu ne repartiras pas d'ici." },
+      { "nom": "Varak", "texte": "Ce duel sera digne des légendes. Et à son terme, un seul d'entre nous se tiendra encore debout." },
+      { "nom": "Gary",  "texte": "Alors prépare-toi. Ce sera moi." },
+      { "nom": "Varak", "texte": "Quelle arrogance ! Tu n'es plus que l'ombre de ce que tu étais. Voyons si ton courage tient à l'épreuve." },
+      { "nom": "Narrateur", "texte": "Les deux magiciens se font face. Une énergie oppressante envahit la forêt. Le duel commence." }
     ]
   },
 
   "colline_tojo_apres": {
-    "nom": "",
     "lignes": [
-      "Narrateur : Varak s'effondre, vaincu.",
-      "Gary : C'est fini, Varak. Tu aurais dû rester à l'écart de mes affaires.",
-      "Varak : Tu... tu es plus fort que je ne le pensais. Voldax sera surpris.",
-      "Gary : Dis-lui que je viens. Et que cette fois, rien ne m'arrêtera.",
-      "Narrateur : Le dernier artefact se matérialise devant Gary, vibrant d'une énergie ancienne.",
-      "Gary : Enfin. Ma puissance est restaurée. Voldax... notre compte n'est pas encore réglé."
+      { "nom": "Narrateur", "texte": "Varak s'effondre, vaincu." },
+      { "nom": "Gary",  "texte": "C'est fini, Varak." },
+      { "nom": "Varak", "texte": "Tu... tu es plus fort que je ne le pensais. Voldax sera surpris." },
+      { "nom": "Gary",  "texte": "Dis-lui que j'arrive. Et que rien ne m'arrêtera cette fois." },
+      { "nom": "Narrateur", "texte": "Le dernier artefact se matérialise devant Gary, vibrant d'une énergie ancienne et familière." },
+      { "nom": "Gary",  "texte": "Ma puissance est restaurée. Voldax... notre compte n'est pas encore réglé." }
     ]
   }
 }

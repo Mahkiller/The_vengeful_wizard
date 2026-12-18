@@ -63,8 +63,8 @@ func _ready() -> void:
 	# Sélectionner 4 questions aléatoires (1-2 de chaque catégorie)
 	_selectionner_questions()
 
-	# Le chevalier parle ; quand son dialogue se termine, le quizz commence.
-	_pnj.nom_affiche = "Le chevalier"
+	# Arturite parle ; quand son dialogue se termine, le quizz commence.
+	_pnj.nom_affiche = "Arturite"
 	_pnj.dialogue_id = "quizz_chevalier"
 	Dialogue.dialogue_fini.connect(_demarrer_quizz, CONNECT_ONE_SHOT)
 
@@ -154,7 +154,7 @@ func _valider() -> void:
 func _dessiner_quizz() -> void:
 	var police := ThemeDB.fallback_font
 
-	# Panneau sombre sous le chevalier, pour que le texte soit lisible
+	# Panneau sombre sous Arturite, pour que le texte soit lisible
 	_ui.draw_rect(Rect2(60, 290, 1160, 420), Color(0.07, 0.07, 0.2, 0.88))
 
 	var numero_affiche := mini(_numero + 1, _enigmes_selectionnees.size())
