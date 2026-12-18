@@ -13,6 +13,10 @@ var inventaire: Array[String] = []
 ## Résultats des minijeux : nom -> { "reussi": bool, "score": int }
 var minijeux: Dictionary = {}
 
+## Vrai une fois qu'on a cliqué sur « Jouer » à l'écran titre. Tant que c'est
+## faux, la carte renvoie vers l'écran titre (voir lieu.gd).
+var partie_demarree := false
+
 ## Repère (Marker2D) où le joueur apparaît dans la prochaine scène.
 var point_arrivee := ""
 ## Scène à rejoindre à la fin d'un minijeu.
@@ -23,6 +27,7 @@ var minijeu_en_cours := ""
 
 func _ready() -> void:
 	_creer_actions()
+
 
 
 # --- Drapeaux ---------------------------------------------------------------

@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://3kctj2cwtcql" path="res://scenes/joueur.tscn" id="2"]
 [ext_resource type="Texture2D" uid="uid://dp84bunkrp45" path="res://images/image_carte/map.jpeg" id="2_datav"]
 [ext_resource type="PackedScene" uid="uid://dandx3qjc78i7" path="res://scenes/sortie.tscn" id="3"]
+[ext_resource type="Script" path="res://scripts/routes.gd" id="5_routes"]
 
 [node name="Carte" type="Node2D" unique_id=496706240]
 script = ExtResource("1")
@@ -17,31 +18,37 @@ position = Vector2(640, 360)
 texture = ExtResource("2_datav")
 
 [node name="Depart" type="Marker2D" parent="." unique_id=657402214]
-position = Vector2(640, 600)
+position = Vector2(645, 587)
 
 [node name="DepuisMarche" type="Marker2D" parent="." unique_id=733747023]
-position = Vector2(260, 400)
+position = Vector2(310, 465)
 
 [node name="DepuisRiviere" type="Marker2D" parent="." unique_id=985813447]
-position = Vector2(640, 400)
+position = Vector2(676, 545)
 
 [node name="DepuisColline" type="Marker2D" parent="." unique_id=142249615]
-position = Vector2(1020, 400)
+position = Vector2(962, 523)
 
 [node name="SortieMarche" parent="." unique_id=1169727739 instance=ExtResource("3")]
-position = Vector2(260, 230)
+position = Vector2(140, 470)
 destination = "res://scenes/lieu_1_marche.tscn"
 libelle = "Sanctuaire"
 message_bloque = "Le sanctuaire t'attend."
-taille = Vector2(220, 150)
+taille = Vector2(160, 120)
+marge_approche = 25.0
+zone_visible = false
+decalage_etiquette = Vector2(0, -70)
 
 [node name="SortieRiviere" parent="." unique_id=1910937799 instance=ExtResource("3")]
-position = Vector2(640, 230)
+position = Vector2(510, 330)
 destination = "res://scenes/lieu_2_riviere.tscn"
 libelle = "Château"
 drapeau_requis = "minijeu_tri_marche_reussi"
 message_bloque = "Tu dois d'abord surmonter l'épreuve du sanctuaire."
-taille = Vector2(220, 150)
+taille = Vector2(260, 240)
+marge_approche = 40.0
+zone_visible = false
+decalage_etiquette = Vector2(0, -190)
 
 [node name="SortieColline" parent="." unique_id=663100211 instance=ExtResource("3")]
 position = Vector2(1020, 230)
@@ -49,7 +56,44 @@ destination = "res://scenes/lieu_3_colline.tscn"
 libelle = "Forêt des Ténèbres"
 drapeau_requis = "minijeu_tri_riviere_reussi"
 message_bloque = "Tu dois d'abord surmonter l'épreuve du château."
-taille = Vector2(220, 150)
+taille = Vector2(200, 130)
+marge_approche = 20.0
+zone_visible = false
+decalage_etiquette = Vector2(0, -60)
+
+[node name="Routes" type="Node2D" parent="."]
+script = ExtResource("5_routes")
+
+[node name="RouteSud" type="Line2D" parent="Routes"]
+points = PackedVector2Array(635, 715, 625, 665, 590, 632, 582, 610, 605, 595, 645, 587, 668, 572, 676, 545, 672, 520, 690, 502, 693, 478, 675, 465, 656, 455)
+width = 5.0
+default_color = Color(1, 0, 1, 0.85)
+
+[node name="RouteEst" type="Line2D" parent="Routes"]
+points = PackedVector2Array(676, 545, 705, 554, 750, 571, 789, 582, 849, 577, 888, 568, 925, 561, 953, 543, 962, 523, 990, 497, 995, 475, 1010, 458, 1018, 433, 995, 416, 962, 407, 942, 390, 945, 368, 970, 352, 939, 342, 900, 322, 877, 303, 860, 283, 849, 260, 826, 251, 786, 254, 753, 266, 730, 288, 707, 303, 673, 314)
+width = 5.0
+default_color = Color(1, 0, 1, 0.85)
+
+[node name="RouteEstFin" type="Line2D" parent="Routes"]
+points = PackedVector2Array(1010, 458, 1046, 447)
+width = 5.0
+default_color = Color(1, 0, 1, 0.85)
+
+[node name="RouteForet" type="Line2D" parent="Routes"]
+points = PackedVector2Array(849, 260, 854, 235, 894, 218, 939, 201, 967, 190, 1000, 188)
+width = 5.0
+default_color = Color(1, 0, 1, 0.85)
+
+[node name="RouteOuestBas" type="Line2D" parent="Routes"]
+points = PackedVector2Array(590, 632, 550, 640, 500, 645, 460, 642, 440, 620, 415, 605, 325, 595, 310, 585, 272, 535, 260, 510, 270, 490)
+width = 5.0
+default_color = Color(1, 0, 1, 0.85)
+
+[node name="RouteOuest" type="Line2D" parent="Routes"]
+points = PackedVector2Array(340, 440, 310, 465, 270, 490, 235, 497, 165, 492, 95, 475, 65, 450, 65, 430, 80, 405, 100, 385, 150, 360, 200, 330, 215, 305)
+width = 5.0
+default_color = Color(1, 0, 1, 0.85)
 
 [node name="Joueur" parent="." unique_id=1497573600 instance=ExtResource("2")]
-position = Vector2(640, 600)
+position = Vector2(645, 587)
+scale = Vector2(0.5, 0.5)

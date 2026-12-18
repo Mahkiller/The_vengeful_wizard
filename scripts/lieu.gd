@@ -27,6 +27,11 @@ var _label_hud: Label
 
 
 func _ready() -> void:
+	# Le jeu commence toujours par l'écran titre, même si Godot a lancé la carte
+	# directement (F6, ou scène principale mal réglée).
+	if nom_lieu == "carte" and not GameState.partie_demarree:
+		get_tree().change_scene_to_file.call_deferred("res://scenes/titre.tscn")
+		return
 	Musique.jouer_principale()
 	RenderingServer.set_default_clear_color(couleur_fond)
 	_creer_murs()

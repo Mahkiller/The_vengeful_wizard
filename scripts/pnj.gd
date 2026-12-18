@@ -11,14 +11,21 @@ extends Interactif
 @export var dialogue_apres := ""
 @export var drapeau_apres := ""
 @export var couleur := Color("E4572E")
+## Scène lancée juste après le dialogue « dialogue_apres » (vide = aucune).
+## Sert à enchaîner sur l'écran de fin.
+@export_file("*.tscn") var scene_fin := ""
 
 
 func interagir() -> void:
 	var id := dialogue_id
+	var apres := false
 	if dialogue_apres != "" and GameState.a_drapeau(drapeau_apres):
 		id = dialogue_apres
+		apres = true
 	if id != "":
 		await Dialogue.jouer(id)
+		if apres and scene_fin != "":
+			Transition.aller_vers(scene_fin)
 
 
 func _ready() -> void:
