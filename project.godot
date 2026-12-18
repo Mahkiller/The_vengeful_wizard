@@ -23,6 +23,7 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 GameState="*res://scripts/game_state.gd"
 Transition="*res://scripts/transition.gd"
 Dialogue="*res://scripts/dialogue.gd"
+Musique="*uid://dqtelr4agb2hk"
 
 [display]
 
