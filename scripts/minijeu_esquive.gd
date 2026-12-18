@@ -12,6 +12,7 @@ const VITESSE_SORT_JOUEUR := 650.0
 const DELAI_CONTRE := 0.45          # secondes entre deux contre-attaques
 const ZONE_X := Vector2(30.0, 1250.0)
 const ZONE_Y := Vector2(90.0, 690.0)
+const MUSIQUE := preload("res://sons/esquive.mp3")
 
 @onready var _joueur: Joueur = $Joueur
 @onready var _adversaire: Pnj = $Pnj
@@ -30,6 +31,7 @@ var _couche: Node2D
 
 
 func _ready() -> void:
+	Musique.jouer(MUSIQUE)
 	RenderingServer.set_default_clear_color(Color("1B1B3A"))
 
 	# L'adversaire n'est pas un personnage à qui parler : pas de nom, pas de bulle E

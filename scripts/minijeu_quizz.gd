@@ -41,6 +41,7 @@ const QUESTIONS_CODE := [
 	{"question": "Quel symbole est utilisé pour commencer un commentaire sur une seule ligne en Java ?", "reponses": ["##", "<!--", "**", "//"], "bonne": 3},
 	{"question": "Quel est le résultat de cette expression en Java : 5 + 3 * 2 ?", "reponses": ["16", "11", "13", "10"], "bonne": 1},
 ]
+const MUSIQUE := preload("res://sons/donjon.mp3")
 
 var _enigmes_selectionnees: Array = []
 
@@ -57,6 +58,7 @@ var _aide: Label
 
 
 func _ready() -> void:
+	Musique.jouer(MUSIQUE)
 	RenderingServer.set_default_clear_color(Color("1B1B3A"))
 	process_physics_priority = 1   # s'exécute après le joueur
 

@@ -8,7 +8,7 @@ const RAYON := 6.0
 
 # Coordonnées en pixels DANS l'image du masque (1344 x 756)
 const SORTIE := Rect2(1290, 320, 54, 90)
-
+const MUSIQUE := preload("res://sons/labyrinthe.mp3")
 @onready var _masque: Sprite2D = $Masque
 @onready var _joueur: Joueur = $Joueur
 
@@ -20,6 +20,7 @@ var _label_info: Label
 
 
 func _ready() -> void:
+	Musique.jouer(MUSIQUE)      
 	RenderingServer.set_default_clear_color(Color("1B1B3A"))
 	process_physics_priority = 1   # s'exécute APRÈS le joueur
 

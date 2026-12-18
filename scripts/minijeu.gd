@@ -9,6 +9,8 @@ extends Node2D
 ## Pour tester un minijeu seul : ouvrez sa scène et lancez-la avec F6.
 
 signal fini(reussi: bool, score: int)
+const SON_VICTOIRE := preload("res://sons/victoiredefi.mp3")
+const SON_DEFAITE := preload("res://sons/defaite.mp3")
 
 ## Nom utilisé si aucun lieu n'a fixé GameState.minijeu_en_cours (test seul).
 @export var nom_minijeu := "minijeu"

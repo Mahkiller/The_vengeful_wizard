@@ -27,6 +27,7 @@ var _label_hud: Label
 
 
 func _ready() -> void:
+	Musique.jouer_principale()
 	RenderingServer.set_default_clear_color(couleur_fond)
 	_creer_murs()
 	_creer_hud()
