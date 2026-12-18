@@ -31,24 +31,24 @@ position = Vector2(1020, 400)
 [node name="SortieMarche" parent="." unique_id=1169727739 instance=ExtResource("3")]
 position = Vector2(260, 230)
 destination = "res://scenes/lieu_1_marche.tscn"
-libelle = "forêt"
-message_bloque = "Le marché t'attend."
+libelle = "Sanctuaire"
+message_bloque = "Le sanctuaire t'attend."
 taille = Vector2(220, 150)
 
 [node name="SortieRiviere" parent="." unique_id=1910937799 instance=ExtResource("3")]
 position = Vector2(640, 230)
 destination = "res://scenes/lieu_2_riviere.tscn"
-libelle = "chateau"
+libelle = "Château"
 drapeau_requis = "minijeu_tri_marche_reussi"
-message_bloque = "Il faut d'abord aider Rado au marché."
+message_bloque = "Tu dois d'abord surmonter l'épreuve du sanctuaire."
 taille = Vector2(220, 150)
 
 [node name="SortieColline" parent="." unique_id=663100211 instance=ExtResource("3")]
 position = Vector2(1020, 230)
 destination = "res://scenes/lieu_3_colline.tscn"
-libelle = "forêt maléfique"
+libelle = "Forêt des Ténèbres"
 drapeau_requis = "minijeu_tri_riviere_reussi"
-message_bloque = "Il faut d'abord aider Soa à la rivière."
+message_bloque = "Tu dois d'abord surmonter l'épreuve du château."
 taille = Vector2(220, 150)
 
 [node name="Joueur" parent="." unique_id=1497573600 instance=ExtResource("2")]
