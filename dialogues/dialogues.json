@@ -118,5 +118,33 @@
       { "nom": "Narrateur", "texte": "Le dernier artefact se matérialise devant Gary, vibrant d'une énergie ancienne et familière." },
       { "nom": "Gary",  "texte": "Ma puissance est restaurée. Voldax... notre compte n'est pas encore réglé." }
     ]
+  },
+
+  "_PARTIE_FINALE": "========== COMBAT FINAL : LA CONFRONTATION ==========",
+
+  "combat_final": {
+    "lignes": [
+      { "nom": "Narrateur", "texte": "Après avoir récupéré ses trois artefacts et retrouvé l'intégralité de ses pouvoirs, Gary était enfin prêt à accomplir sa quête." },
+      { "nom": "Narrateur", "texte": "Grâce à la puissance de ses artefacts, il se téléporta jusqu'au repaire de Voldax, là où tout avait commencé." },
+      { "nom": "Narrateur", "texte": "Après tant d'années, les deux anciens compagnons allaient enfin se retrouver. Non en frères d'armes, mais en ennemis." },
+      { "nom": "Gary",    "texte": "Enfin... Nous nous retrouvons, Voldax." },
+      { "nom": "Voldax",  "texte": "Tu as retrouvé tous tes pouvoirs, à ce que je vois. Je dois reconnaître que tu as fait preuve d'une persévérance remarquable." },
+      { "nom": "Gary",    "texte": "Oui. Et je les ai retrouvés pour une seule raison : mettre un terme à tes méfaits et empêcher tes ambitions de détruire ce monde." },
+      { "nom": "Voldax",  "texte": "Détruire ce monde ? Mais de quoi parles-tu, mon cher ami ? Tout ce que j'ai entrepris, je l'ai fait pour nous." },
+      { "nom": "Gary",    "texte": "Pour nous ? Qu'est-ce que tu racontes ?" },
+      { "nom": "Voldax",  "texte": "N'as-tu jamais ouvert les yeux ? Ce monde est imparfait, corrompu, rongé par l'injustice. Les faibles souffrent pendant que les puissants imposent leur volonté." },
+      { "nom": "Voldax",  "texte": "Alors j'ai décidé d'y mettre un terme. Je vais reconstruire ce monde... Le rendre plus beau, plus juste, plus fort... PLUS PARFAIT !" },
+      { "nom": "Gary",    "texte": "Et tu oses prétendre que cela justifie ta trahison ? Le vol de mes pouvoirs ?" },
+      { "nom": "Voldax",  "texte": "Ce n'était qu'une étape nécessaire. Je ne pouvais pas me permettre de te laisser sur mon chemin. Tu aurais tout fait pour m'arrêter." },
+      { "nom": "Gary",    "texte": "Dans ce cas, pourquoi ne pas m'avoir simplement tué ? Cela t'aurait épargné bien des problèmes." },
+      { "nom": "Voldax",  "texte": "Parce que, malgré tout... tu restes la seule personne que j'aie jamais considérée comme ma famille. Je n'ai jamais pu me résoudre à mettre fin à tes jours." },
+      { "nom": "Gary",    "texte": "Cette famille dont tu parles n'existe plus depuis le jour où tu m'as trahi. J'ai peut-être autrefois partagé tes rêves, mais jamais je ne laisserai tes ambitions condamner ce monde." },
+      { "nom": "Voldax",  "texte": "Quelle déception, Gary... Même après tout ce temps, tu refuses toujours de comprendre." },
+      { "nom": "Gary",    "texte": "Je ne suis pas venu ici pour te convaincre. Je suis venu pour t'arrêter. Et je le ferai, quoi qu'il m'en coûte !" },
+      { "nom": "Voldax",  "texte": "Alors soit... Plus de regrets, plus d'hésitation. Viens, Gary. Réglons cette histoire une bonne fois pour toutes !" },
+      { "nom": "Narrateur", "texte": "Les deux anciens compagnons se préparèrent au combat. Leurs pouvoirs commencèrent à s'intensifier, faisant trembler les fondations du repaire." },
+      { "nom": "Narrateur", "texte": "Après tant d'années de fraternité, de trahison et de rancœur, leur destin allait enfin se jouer dans un ultime affrontement." },
+      { "nom": "Narrateur", "texte": "Le combat final venait de commencer." }
+    ]
   }
 }
