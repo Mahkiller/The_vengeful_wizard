@@ -21,5 +21,16 @@ func interagir() -> void:
 		await Dialogue.jouer(id)
 
 
+func _ready() -> void:
+	# Ajoute un corps statique pour bloquer le joueur (le Area2D seul ne bloque pas)
+	var corps := StaticBody2D.new()
+	var forme := CollisionShape2D.new()
+	var cercle := CircleShape2D.new()
+	cercle.radius = 32.0
+	forme.shape = cercle
+	corps.add_child(forme)
+	add_child(corps)
+
+
 func _draw() -> void:
 	_dessiner_invite()
