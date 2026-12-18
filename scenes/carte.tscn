@@ -20,28 +20,32 @@ texture = ExtResource("2_datav")
 position = Vector2(640, 600)
 
 [node name="DepuisMarche" type="Marker2D" parent="." unique_id=733747023]
-position = Vector2(260, 400)
+position = Vector2(380, 590)
 
 [node name="DepuisRiviere" type="Marker2D" parent="." unique_id=985813447]
-position = Vector2(640, 400)
+position = Vector2(510, 540)
 
 [node name="DepuisColline" type="Marker2D" parent="." unique_id=142249615]
-position = Vector2(1020, 400)
+position = Vector2(1020, 430)
 
 [node name="SortieMarche" parent="." unique_id=1169727739 instance=ExtResource("3")]
-position = Vector2(260, 230)
+position = Vector2(200, 480)
 destination = "res://scenes/lieu_1_marche.tscn"
 libelle = "Sanctuaire"
 message_bloque = "Le sanctuaire t'attend."
 taille = Vector2(220, 150)
+marge_approche = 40.0
+zone_visible = false
 
 [node name="SortieRiviere" parent="." unique_id=1910937799 instance=ExtResource("3")]
-position = Vector2(640, 230)
+position = Vector2(510, 330)
 destination = "res://scenes/lieu_2_riviere.tscn"
 libelle = "Château"
 drapeau_requis = "minijeu_tri_marche_reussi"
 message_bloque = "Tu dois d'abord surmonter l'épreuve du sanctuaire."
-taille = Vector2(220, 150)
+taille = Vector2(260, 240)
+marge_approche = 40.0
+zone_visible = false
 
 [node name="SortieColline" parent="." unique_id=663100211 instance=ExtResource("3")]
 position = Vector2(1020, 230)
@@ -50,6 +54,8 @@ libelle = "Forêt des Ténèbres"
 drapeau_requis = "minijeu_tri_riviere_reussi"
 message_bloque = "Tu dois d'abord surmonter l'épreuve du château."
 taille = Vector2(220, 150)
+marge_approche = 40.0
+zone_visible = false
 
 [node name="Joueur" parent="." unique_id=1497573600 instance=ExtResource("2")]
 position = Vector2(640, 600)

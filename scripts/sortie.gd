@@ -13,6 +13,11 @@ extends Area2D
 @export var drapeau_requis := ""
 @export var message_bloque := "Ce passage est fermé pour le moment."
 @export var taille := Vector2(160, 160)
+## Faux = la zone reste active (collision) mais aucun carré n'est dessiné.
+@export var zone_visible := true
+## Marge (en pixels) autour de la zone : le passage s'active dès que le joueur
+## s'approche à cette distance du bord.
+@export var marge_approche := 0.0
 @export var couleur_fond_bloc := Color("F7EBCBD9")
 @export var couleur_cadre := Color("D9A21B")
 @export var couleur_texte := Color("1B1B3A")
@@ -20,18 +25,41 @@ extends Area2D
 @export var taille_texte := 24
 
 
+var _joueur_dedans := false
+var _initialise := false
+
+
 func _ready() -> void:
 	var forme: CollisionShape2D = $Forme
 	var rectangle := RectangleShape2D.new()
-	rectangle.size = taille
+	rectangle.size = taille + Vector2.ONE * marge_approche * 2.0
 	forme.shape = rectangle
-	body_entered.connect(_on_body_entered)
 	queue_redraw()
 
 
-func _on_body_entered(corps: Node2D) -> void:
-	if not corps.is_in_group("joueur"):
+## Détection par la position du joueur : fonctionne même si les carrés sont
+## invisibles et sans dépendre des couches de collision.
+func _physics_process(_delta: float) -> void:
+	var joueur := get_tree().get_first_node_in_group("joueur") as Node2D
+	if joueur == null:
 		return
+	var local := to_local(joueur.global_position)
+	var zone := Rect2(-taille / 2.0, taille).grow(marge_approche)
+	var dedans := zone.has_point(local)
+	# Première image : on mémorise l'état sans rien déclencher (le joueur peut
+	# réapparaître juste à côté en revenant d'un lieu).
+	if not _initialise:
+		_initialise = true
+		_joueur_dedans = dedans
+		return
+	if Dialogue.actif or Transition.occupe:
+		return
+	if dedans and not _joueur_dedans:
+		_declencher()
+	_joueur_dedans = dedans
+
+
+func _declencher() -> void:
 	if drapeau_requis != "" and not GameState.a_drapeau(drapeau_requis):
 		Dialogue.dire("", message_bloque)
 		return
@@ -43,6 +71,8 @@ func _on_body_entered(corps: Node2D) -> void:
 
 
 func _draw() -> void:
+	if not zone_visible:
+		return
 	var rect := Rect2(-taille / 2.0, taille)
 	draw_rect(rect, couleur_fond_bloc)
 	draw_rect(rect, couleur_cadre, false, epaisseur_cadre)
