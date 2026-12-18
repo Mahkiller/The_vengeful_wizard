@@ -1,79 +1,150 @@
 {
+  "_PARTIE_1": "========== DEFI 1 : LE GARDIEN DU LABYRINTHE ==========",
+
   "carte_intro": {
-	"nom": "Narrateur",
-	"lignes": [
-	  "Bienvenue ! Trois lieux t'attendent : le marché, la rivière et la colline.",
-	  "Déplace-toi avec les flèches ou ZQSD. Appuie sur E pour parler ou agir.",
-      "Commence par le marché."
-	]
+    "lignes": [
+      { "nom": "Narrateur", "texte": "Bienvenue dans les terres mystiques d'Indeval." },
+      { "nom": "Narrateur", "texte": "Vous incarnez Gary, un puissant magicien autrefois trahi par son frère d'armes, Voldax." },
+      { "nom": "Narrateur", "texte": "Déplacez-vous avec les flèches ou ZQSD. Appuyez sur E pour parler ou interagir." },
+      { "nom": "Narrateur", "texte": "Votre quête commence ici. Retrouvez vos pouvoirs perdus !" }
+    ]
   },
+
   "marche_arrivee": {
-	"nom": "Narrateur",
-	"lignes": [
-	  "Le marché est en pleine effervescence.",
-      "Rado semble avoir besoin d'aide pour trier sa marchandise."
-	]
+    "lignes": [
+      { "nom": "Narrateur", "texte": "Gary arrive aux abords d'un ancien sanctuaire oublié." },
+      { "nom": "Narrateur", "texte": "Un immense portail de pierre se dresse devant lui, couvert de runes millénaires." },
+      { "nom": "Narrateur", "texte": "Un elfe mystérieux semble l'attendre." }
+    ]
   },
+
   "marche_rado": {
-	"nom": "Rado",
-	"lignes": [
-	  "Bonjour ! Mes paniers sont tous mélangés.",
-      "Va voir la borne « Défi » : trie les fruits mûrs à gauche, les abîmés à droite."
-	]
+    "lignes": [
+      { "nom": "Lumis", "texte": "Salutations, noble magicien. Que les bénédictions de la Mère Nature accompagnent votre voyage." },
+      { "nom": "Lumis", "texte": "Je me nomme Lumis, gardien de ce sanctuaire et serviteur du seigneur Voldax." },
+      { "nom": "Gary",  "texte": "Voldax... Son influence s'étend donc jusque dans ces terres. Es-tu là pour m'empêcher de récupérer ce qui m'appartient ?" },
+      { "nom": "Lumis", "texte": "Nullement. Je suis ici pour vous soumettre à une épreuve. L'artefact que vous cherchez repose au cœur de ce labyrinthe." },
+      { "nom": "Lumis", "texte": "Si vous souhaitez retrouver vos pouvoirs, vous devrez prouver que vous en êtes digne." },
+      { "nom": "Gary",  "texte": "Et pourquoi ferais-je confiance à un serviteur de Voldax ? Rien ne me garantit que ce n'est pas un piège." },
+      { "nom": "Lumis", "texte": "Votre méfiance est légitime. Je vous donne ma parole sur l'Arbre-Monde lui-même : je n'interviendrai en aucune façon." },
+      { "nom": "Lumis", "texte": "Franchissez ce portail jusqu'à la borne. Votre destinée vous attend de l'autre côté." },
+      { "nom": "Gary",  "texte": "Très bien. Mais si c'est un piège, tu le regretteras." }
+    ]
   },
-	"quizz_chevalier": {
-	"nom": "Le chevalier",
-	"lignes": [
-	  "Halte ! Nul ne franchit ces portes sans résoudre mes énigmes.",
-      "Réponds juste à deux énigmes sur trois, et le passage s'ouvrira."
-	]
-  },
+
   "marche_rado_apres": {
-	"nom": "Rado",
-	"lignes": [
-	  "Merci, tu m'as sauvé la matinée !",
-      "Prends cette clé de bois. Elle ouvrira le chemin de la rivière."
-	],
-	"donne_objet": "Clé de bois"
+    "lignes": [
+      { "nom": "Lumis", "texte": "Vous avez traversé le labyrinthe... Je dois admettre que c'est impressionnant." },
+      { "nom": "Gary",  "texte": "Je sens à nouveau cette énergie. C'est un début." },
+      { "nom": "Lumis", "texte": "L'artefact est vôtre, magicien. Vous l'avez amplement mérité." },
+      { "nom": "Gary",  "texte": "Voldax, prépare-toi. Notre prochaine rencontre sera bien différente." },
+      { "nom": "Lumis", "texte": "Que l'Arbre-Monde guide vos pas vers les prochaines épreuves." }
+    ]
   },
+
+  "_PARTIE_2": "========== DEFI 2 : ARTURITE ET SES ENIGMES ==========",
+
   "riviere_arrivee": {
-	"nom": "Narrateur",
-	"lignes": [
-      "L'eau coule doucement. Soa pêche sur la berge."
-	]
+    "lignes": [
+      { "nom": "Narrateur", "texte": "Gary franchit les grandes portes d'un château aux tours sombres." },
+      { "nom": "Narrateur", "texte": "Le silence de pierre résonne à chacun de ses pas." },
+      { "nom": "Narrateur", "texte": "Au centre de la cour intérieure, un chevalier en armure l'attend, immobile." }
+    ]
   },
+
   "riviere_soa": {
-	"nom": "Soa",
-	"lignes": [
-      "Les poissons ne mordent plus. Peux-tu m'aider à trier mes prises ?"
-	]
+    "lignes": [
+      { "nom": "Arturite", "texte": "Qui ose s'approcher de ces lieux ? Déclare ton identité, étranger !" },
+      { "nom": "Gary",     "texte": "Je suis venu reprendre ce qui m'appartient." },
+      { "nom": "Arturite", "texte": "Ce qui t'appartient ? Parle clairement, aventurier." },
+      { "nom": "Gary",     "texte": "Tu travailles pour Voldax. Et l'un de mes artefacts est scellé ici." },
+      { "nom": "Arturite", "texte": "Voldax... Tu connais mon maître. Attends — serais-tu Gary, son ancien compagnon d'armes ?" },
+      { "nom": "Gary",     "texte": "Lui-même. Et je suis venu reprendre mes pouvoirs." },
+      { "nom": "Arturite", "texte": "L'ancien compagnon de mon maître vient réclamer ce qu'il a perdu. Soit !" },
+      { "nom": "Arturite", "texte": "Je vais te soumettre à une épreuve de sagesse. Une seule erreur te condamnera." },
+      { "nom": "Gary",     "texte": "Je suis prêt. Que ça commence." },
+      { "nom": "Arturite", "texte": "Ne sois pas présomptueux. Va jusqu'à la borne — seule ta sagesse te conduira à l'artefact." }
+    ]
   },
+
   "riviere_soa_apres": {
-	"nom": "Soa",
-	"lignes": [
-	  "Bravo ! Voici une plume de héron, un porte-bonheur.",
-      "Tojo t'attend en haut de la colline."
-	],
-	"donne_objet": "Plume de héron"
+    "lignes": [
+      { "nom": "Arturite", "texte": "Tu as surmonté l'épreuve. Je ne t'aurais pas cru capable d'aller aussi loin." },
+      { "nom": "Gary",     "texte": "Un deuxième artefact. Ma puissance revient." },
+      { "nom": "Arturite", "texte": "Continue ta route, Gary. Voldax sait que tu viens." },
+      { "nom": "Gary",     "texte": "Qu'il m'attende. Je serai prêt." }
+    ]
   },
+
+  "quizz_chevalier": {
+    "lignes": [
+      { "nom": "Arturite", "texte": "Halte-là ! Nul ne franchit ces portes sans avoir prouvé sa sagesse." },
+      { "nom": "Arturite", "texte": "Je vais te poser quatre questions sur différents domaines : fantaisie, magie, jeux vidéo et programmation." },
+      { "nom": "Arturite", "texte": "Réponds correctement à au moins trois d'entre elles... si tu en es capable." }
+    ]
+  },
+
+  "_PARTIE_3": "========== DEFI 3 : LE DUEL CONTRE VARAK ==========",
+
   "colline_arrivee": {
-	"nom": "Narrateur",
-	"lignes": [
-      "Le vent souffle fort au sommet. Tojo regarde l'horizon."
-	]
+    "lignes": [
+      { "nom": "Narrateur", "texte": "Deux artefacts récupérés. Gary n'a plus qu'un obstacle avant de retrouver sa pleine puissance." },
+      { "nom": "Narrateur", "texte": "Son chemin le mène jusqu'à la Forêt des Ténèbres, un lieu où la lumière du jour peine à traverser l'épais feuillage." },
+      { "nom": "Narrateur", "texte": "C'est ici que réside Varak le Terrible — magicien impitoyable et l'un des plus fervents serviteurs de Voldax." },
+      { "nom": "Narrateur", "texte": "Cette fois, ce ne sera pas une épreuve ni une énigme. Ce sera un duel." }
+    ]
   },
+
   "colline_tojo": {
-	"nom": "Tojo",
-	"lignes": [
-      "Tu as fait un long chemin. Un dernier défi, et l'histoire est complète."
-	]
+    "lignes": [
+      { "nom": "Varak", "texte": "Mais qui voilà... Le grand Gary en personne. Je dois admettre que ta visite me surprend." },
+      { "nom": "Gary",  "texte": "Épargne-moi tes salutations, Varak. Nous sommes bien au-delà des politesses." },
+      { "nom": "Varak", "texte": "Toujours aussi direct. Je dois tout de même reconnaître une certaine valeur à celui que mon maître considère comme son égal." },
+      { "nom": "Gary",  "texte": "Je ne suis pas venu chercher des compliments. Je veux mon artefact." },
+      { "nom": "Varak", "texte": "Je m'en doutais. Mais sache que tu ne repartiras pas d'ici." },
+      { "nom": "Varak", "texte": "Ce duel sera digne des légendes. Et à son terme, un seul d'entre nous se tiendra encore debout." },
+      { "nom": "Gary",  "texte": "Alors prépare-toi. Ce sera moi." },
+      { "nom": "Varak", "texte": "Quelle arrogance ! Tu n'es plus que l'ombre de ce que tu étais. Voyons si ton courage tient à l'épreuve." },
+      { "nom": "Narrateur", "texte": "Les deux magiciens se font face. Une énergie oppressante envahit la forêt. Le duel commence." }
+    ]
   },
+
   "colline_tojo_apres": {
-	"nom": "Tojo",
-	"lignes": [
-	  "Tu as réuni tous les indices.",
-      "Voici la fin de cet exemple. À vous d'écrire la vraie histoire !"
-	],
-	"pose_drapeau": "fin_jeu"
+    "lignes": [
+      { "nom": "Narrateur", "texte": "Varak s'effondre, vaincu." },
+      { "nom": "Gary",  "texte": "C'est fini, Varak." },
+      { "nom": "Varak", "texte": "Tu... tu es plus fort que je ne le pensais. Voldax sera surpris." },
+      { "nom": "Gary",  "texte": "Dis-lui que j'arrive. Et que rien ne m'arrêtera cette fois." },
+      { "nom": "Narrateur", "texte": "Le dernier artefact se matérialise devant Gary, vibrant d'une énergie ancienne et familière." },
+      { "nom": "Gary",  "texte": "Ma puissance est restaurée. Voldax... notre compte n'est pas encore réglé." }
+    ]
+  },
+
+  "_PARTIE_FINALE": "========== COMBAT FINAL : LA CONFRONTATION ==========",
+
+  "combat_final": {
+    "lignes": [
+      { "nom": "Narrateur", "texte": "Après avoir récupéré ses trois artefacts et retrouvé l'intégralité de ses pouvoirs, Gary était enfin prêt à accomplir sa quête." },
+      { "nom": "Narrateur", "texte": "Grâce à la puissance de ses artefacts, il se téléporta jusqu'au repaire de Voldax, là où tout avait commencé." },
+      { "nom": "Narrateur", "texte": "Après tant d'années, les deux anciens compagnons allaient enfin se retrouver. Non en frères d'armes, mais en ennemis." },
+      { "nom": "Gary",    "texte": "Enfin... Nous nous retrouvons, Voldax." },
+      { "nom": "Voldax",  "texte": "Tu as retrouvé tous tes pouvoirs, à ce que je vois. Je dois reconnaître que tu as fait preuve d'une persévérance remarquable." },
+      { "nom": "Gary",    "texte": "Oui. Et je les ai retrouvés pour une seule raison : mettre un terme à tes méfaits et empêcher tes ambitions de détruire ce monde." },
+      { "nom": "Voldax",  "texte": "Détruire ce monde ? Mais de quoi parles-tu, mon cher ami ? Tout ce que j'ai entrepris, je l'ai fait pour nous." },
+      { "nom": "Gary",    "texte": "Pour nous ? Qu'est-ce que tu racontes ?" },
+      { "nom": "Voldax",  "texte": "N'as-tu jamais ouvert les yeux ? Ce monde est imparfait, corrompu, rongé par l'injustice. Les faibles souffrent pendant que les puissants imposent leur volonté." },
+      { "nom": "Voldax",  "texte": "Alors j'ai décidé d'y mettre un terme. Je vais reconstruire ce monde... Le rendre plus beau, plus juste, plus fort... PLUS PARFAIT !" },
+      { "nom": "Gary",    "texte": "Et tu oses prétendre que cela justifie ta trahison ? Le vol de mes pouvoirs ?" },
+      { "nom": "Voldax",  "texte": "Ce n'était qu'une étape nécessaire. Je ne pouvais pas me permettre de te laisser sur mon chemin. Tu aurais tout fait pour m'arrêter." },
+      { "nom": "Gary",    "texte": "Dans ce cas, pourquoi ne pas m'avoir simplement tué ? Cela t'aurait épargné bien des problèmes." },
+      { "nom": "Voldax",  "texte": "Parce que, malgré tout... tu restes la seule personne que j'aie jamais considérée comme ma famille. Je n'ai jamais pu me résoudre à mettre fin à tes jours." },
+      { "nom": "Gary",    "texte": "Cette famille dont tu parles n'existe plus depuis le jour où tu m'as trahi. J'ai peut-être autrefois partagé tes rêves, mais jamais je ne laisserai tes ambitions condamner ce monde." },
+      { "nom": "Voldax",  "texte": "Quelle déception, Gary... Même après tout ce temps, tu refuses toujours de comprendre." },
+      { "nom": "Gary",    "texte": "Je ne suis pas venu ici pour te convaincre. Je suis venu pour t'arrêter. Et je le ferai, quoi qu'il m'en coûte !" },
+      { "nom": "Voldax",  "texte": "Alors soit... Plus de regrets, plus d'hésitation. Viens, Gary. Réglons cette histoire une bonne fois pour toutes !" },
+      { "nom": "Narrateur", "texte": "Les deux anciens compagnons se préparèrent au combat. Leurs pouvoirs commencèrent à s'intensifier, faisant trembler les fondations du repaire." },
+      { "nom": "Narrateur", "texte": "Après tant d'années de fraternité, de trahison et de rancœur, leur destin allait enfin se jouer dans un ultime affrontement." },
+      { "nom": "Narrateur", "texte": "Le combat final venait de commencer." }
+    ]
   }
 }

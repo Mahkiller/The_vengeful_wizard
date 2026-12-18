@@ -32,7 +32,7 @@ taille = Vector2(260, 90)
 
 [node name="PnjRado" parent="." unique_id=1016436874 instance=ExtResource("3")]
 position = Vector2(367, 307)
-nom_affiche = "Rado"
+nom_affiche = "Lumis"
 dialogue_id = "marche_rado"
 dialogue_apres = "marche_rado_apres"
 drapeau_apres = "minijeu_tri_marche_reussi"

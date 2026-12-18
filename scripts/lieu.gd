@@ -38,13 +38,54 @@ func _ready() -> void:
 
 
 func _sequence_arrivee() -> void:
-	
 	await get_tree().process_frame
 	while Transition.occupe:
 		await get_tree().process_frame
+
+	# Dialogue d'arrivée narratif (joué une seule fois)
 	if dialogue_arrivee != "" and not GameState.a_drapeau("vu_" + nom_lieu):
 		GameState.poser_drapeau("vu_" + nom_lieu)
 		await Dialogue.jouer(dialogue_arrivee)
+		# Après le dialogue d'arrivée, approcher automatiquement le PNJ
+		await _approcher_pnj()
+
+
+## Déplace le joueur vers le PNJ et déclenche son dialogue automatiquement.
+func _approcher_pnj() -> void:
+	var joueur := get_node_or_null("Joueur") as CharacterBody2D
+	var pnj := _trouver_pnj()
+	if joueur == null or pnj == null:
+		return
+
+	# Désactive le contrôle du joueur pendant l'approche
+	joueur.set_physics_process(false)
+	joueur.set_process_unhandled_input(false)
+
+	# Déplace le joueur vers le PNJ par petits pas
+	var cible := pnj.position + Vector2(0, 80)
+	var vitesse_approche := 220.0
+	while joueur.position.distance_to(cible) > 8.0:
+		var direction := (cible - joueur.position).normalized()
+		joueur.position += direction * vitesse_approche * get_process_delta_time()
+		await get_tree().process_frame
+
+	joueur.position = cible
+
+	# Rend le contrôle au joueur
+	joueur.set_physics_process(true)
+	joueur.set_process_unhandled_input(true)
+
+	# Déclenche le dialogue du PNJ
+	await get_tree().process_frame
+	await pnj.interagir()
+
+
+## Cherche le premier nœud Pnj dans la scène.
+func _trouver_pnj() -> Pnj:
+	for enfant in get_children():
+		if enfant is Pnj:
+			return enfant
+	return null
 
 
 ## Lance le minijeu du lieu (appelée à l'arrivée ou par la borne).

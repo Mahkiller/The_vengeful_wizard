@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://dandx3qjc78i7" path="res://scenes/sortie.tscn" id="4"]
 [ext_resource type="PackedScene" uid="uid://bgiw5uffx85yw" path="res://scenes/borne.tscn" id="5"]
 [ext_resource type="Texture2D" uid="uid://dlv5k8t8aikui" path="res://images/images_fond_et_artefact/portail.png" id="7_qhoun"]
+[ext_resource type="Texture2D" uid="uid://bl8bgjpqfvhi3" path="res://images/images_perso/chevalier.png" id="8_chev"]
 
 [node name="LieuRiviere" type="Node2D" unique_id=2002019318]
 script = ExtResource("1")
@@ -33,11 +34,14 @@ taille = Vector2(260, 90)
 
 [node name="PnjSoa" parent="." unique_id=607475783 instance=ExtResource("3")]
 position = Vector2(380, 300)
-nom_affiche = "Soa"
+nom_affiche = "Arturite"
 dialogue_id = "riviere_soa"
 dialogue_apres = "riviere_soa_apres"
 drapeau_apres = "minijeu_tri_riviere_reussi"
 couleur = Color(0.18, 0.525, 0.671, 1)
+
+[node name="Sprite2D" parent="PnjSoa" index="0" unique_id=1176498410]
+texture = ExtResource("8_chev")
 
 [node name="Borne" parent="." unique_id=1682245616 instance=ExtResource("5")]
 position = Vector2(1200, 328)
