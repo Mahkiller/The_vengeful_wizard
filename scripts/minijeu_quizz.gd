@@ -160,20 +160,20 @@ func _dessiner_quizz() -> void:
 	_ui.draw_rect(Rect2(60, 290, 1160, 420), Color(0.07, 0.07, 0.2, 0.88))
 
 	var numero_affiche := mini(_numero + 1, _enigmes_selectionnees.size())
-	_ui.draw_string(police, Vector2(0, 328),
+	_ui.draw_string(police, Vector2(0, 322),
 			"Question %d / %d     Bonnes réponses : %d" % [numero_affiche, _enigmes_selectionnees.size(), _score],
 			HORIZONTAL_ALIGNMENT_CENTER, 1280, 22, Color("F5B700"))
 
 	if _numero < _enigmes_selectionnees.size():
 		var enigme: Dictionary = _enigmes_selectionnees[_numero]
-		_ui.draw_multiline_string(police, Vector2(100, 375), str(enigme["question"]),
+		_ui.draw_multiline_string(police, Vector2(100, 360), str(enigme["question"]),
 				HORIZONTAL_ALIGNMENT_CENTER, 1080, 28, -1, Color.WHITE)
 		var reponses: Array = enigme["reponses"]
 		for i in reponses.size():
-			var rect := Rect2(240, 440 + i * 60, 800, 52)
+			var rect := Rect2(240, 416 + i * 54, 800, 46)
 			var fond := Color("76B729") if i == _choix else Color("3D3D6B")
 			_ui.draw_rect(rect, fond)
-			_ui.draw_string(police, Vector2(rect.position.x, rect.position.y + 36),
+			_ui.draw_string(police, Vector2(rect.position.x, rect.position.y + 32),
 					str(reponses[i]), HORIZONTAL_ALIGNMENT_CENTER, rect.size.x, 24, Color.WHITE)
 
 	_ui.draw_string(police, Vector2(0, 660), _message,
