@@ -12,11 +12,11 @@ titre = "La carte"
 couleur_fond = Color(0.953, 0.937, 0.902, 1)
 dialogue_arrivee = "carte_intro"
 
+<<<<<<< HEAD
 [node name="Fond" type="Sprite2D" parent="." unique_id=1225171258]
+=======
+[node name="Fond" type="Sprite2D" parent="." unique_id=1017681736]
 position = Vector2(640, 360)
-scale = Vector2(0.952, 0.952)
-texture = ExtResource("2_datav")
-
 [node name="Depart" type="Marker2D" parent="." unique_id=657402214]
 position = Vector2(640, 600)
 
