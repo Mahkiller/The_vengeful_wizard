@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://diee2iq7d7s6v" path="res://scripts/lieu.gd" id="1"]
 [ext_resource type="PackedScene" uid="uid://3kctj2cwtcql" path="res://scenes/joueur.tscn" id="2"]
+[ext_resource type="Texture2D" uid="uid://dp84bunkrp45" path="res://images/image_carte/map.jpeg" id="2_datav"]
 [ext_resource type="PackedScene" uid="uid://dandx3qjc78i7" path="res://scenes/sortie.tscn" id="3"]
 
 [node name="Carte" type="Node2D" unique_id=496706240]
@@ -10,6 +11,11 @@ nom_lieu = "carte"
 titre = "La carte"
 couleur_fond = Color(0.953, 0.937, 0.902, 1)
 dialogue_arrivee = "carte_intro"
+
+[node name="Fond" type="Sprite2D" parent="." unique_id=1225171258]
+position = Vector2(640, 360)
+scale = Vector2(0.952, 0.952)
+texture = ExtResource("2_datav")
 
 [node name="Depart" type="Marker2D" parent="." unique_id=657402214]
 position = Vector2(640, 600)
@@ -26,14 +32,14 @@ position = Vector2(1020, 400)
 [node name="SortieMarche" parent="." unique_id=1169727739 instance=ExtResource("3")]
 position = Vector2(260, 230)
 destination = "res://scenes/lieu_1_marche.tscn"
-libelle = "Marché"
+libelle = "forêt"
 message_bloque = "Le marché t'attend."
 taille = Vector2(220, 150)
 
 [node name="SortieRiviere" parent="." unique_id=1910937799 instance=ExtResource("3")]
 position = Vector2(640, 230)
 destination = "res://scenes/lieu_2_riviere.tscn"
-libelle = "Rivière"
+libelle = "chateau"
 drapeau_requis = "minijeu_tri_marche_reussi"
 message_bloque = "Il faut d'abord aider Rado au marché."
 taille = Vector2(220, 150)
@@ -41,7 +47,7 @@ taille = Vector2(220, 150)
 [node name="SortieColline" parent="." unique_id=663100211 instance=ExtResource("3")]
 position = Vector2(1020, 230)
 destination = "res://scenes/lieu_3_colline.tscn"
-libelle = "Colline"
+libelle = "forêt maléfique"
 drapeau_requis = "minijeu_tri_riviere_reussi"
 message_bloque = "Il faut d'abord aider Soa à la rivière."
 taille = Vector2(220, 150)

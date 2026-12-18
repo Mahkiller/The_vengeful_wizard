@@ -13,6 +13,11 @@ extends Area2D
 @export var drapeau_requis := ""
 @export var message_bloque := "Ce passage est fermé pour le moment."
 @export var taille := Vector2(160, 160)
+@export var couleur_fond_bloc := Color("F7EBCBD9")
+@export var couleur_cadre := Color("D9A21B")
+@export var couleur_texte := Color("1B1B3A")
+@export var epaisseur_cadre := 4
+@export var taille_texte := 24
 
 
 func _ready() -> void:
@@ -39,7 +44,7 @@ func _on_body_entered(corps: Node2D) -> void:
 
 func _draw() -> void:
 	var rect := Rect2(-taille / 2.0, taille)
-	draw_rect(rect, Color(0.13, 0.18, 0.46, 0.18))
-	draw_rect(rect, Color("222E76"), false, 3.0)
+	draw_rect(rect, couleur_fond_bloc)
+	draw_rect(rect, couleur_cadre, false, epaisseur_cadre)
 	draw_string(ThemeDB.fallback_font, Vector2(-taille.x / 2.0, 8), libelle,
-			HORIZONTAL_ALIGNMENT_CENTER, taille.x, 24, Color("222E76"))
+			HORIZONTAL_ALIGNMENT_CENTER, taille.x, taille_texte, couleur_texte)
