@@ -54,7 +54,7 @@ script = ExtResource("1")
 position = Vector2(4.9882817, 12.755898)
 scale = Vector2(0.23921534, 0.2462694)
 sprite_frames = SubResource("SpriteFrames_17g7c")
-animation = &"derriere"
+animation = &"droite"
 
 [node name="Forme" type="CollisionShape2D" parent="." unique_id=666707129]
 shape = SubResource("1")
