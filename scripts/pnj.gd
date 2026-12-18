@@ -22,5 +22,4 @@ func interagir() -> void:
 
 
 func _draw() -> void:
-	_dessiner_texte(nom_affiche, Vector2(0, -34))
 	_dessiner_invite()
