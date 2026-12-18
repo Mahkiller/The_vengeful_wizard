@@ -12,6 +12,10 @@ signal fini(reussi: bool, score: int)
 const SON_VICTOIRE := preload("res://sons/victoiredefi.mp3")
 const SON_DEFAITE := preload("res://sons/defaite.mp3")
 
+## Dernier défi du jeu : quand il est réussi, on enchaîne directement sur la fin.
+const NOM_DERNIER_DEFI := "tri_colline"
+const SCENE_FIN := "res://scenes/fin.tscn"
+
 ## Nom utilisé si aucun lieu n'a fixé GameState.minijeu_en_cours (test seul).
 @export var nom_minijeu := "minijeu"
 
@@ -29,6 +33,10 @@ func terminer(reussi: bool, score: int) -> void:
 	fini.emit(reussi, score)
 	_afficher_resultat(reussi, score)
 	await get_tree().create_timer(1.6).timeout
+	if reussi and nom == NOM_DERNIER_DEFI:
+		GameState.minijeu_en_cours = ""
+		Transition.aller_vers(SCENE_FIN)
+		return
 	retour()
 
 

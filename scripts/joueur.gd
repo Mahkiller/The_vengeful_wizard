@@ -19,6 +19,8 @@ var _marche_prete := false           # vrai si l'animation actuelle a plusieurs 
 var _hauteur_saut := 0.0
 var _position_base := Vector2.ZERO
 var _decalage_applique := Vector2.ZERO
+var _routes: Node = null             # réseau de routes de la scène (s'il existe)
+var _routes_initialisees := false
 
 
 func _ready() -> void:
@@ -30,13 +32,35 @@ func _ready() -> void:
 	zone.area_exited.connect(_on_zone_area_exited)
 
 
-func _physics_process(_delta: float) -> void:
+func _physics_process(delta: float) -> void:
 	if Dialogue.actif or Transition.occupe:
 		velocity = Vector2.ZERO
 	else:
 		velocity = Input.get_vector("gauche", "droite", "haut", "bas") * vitesse
+	_suivre_routes(delta)
 	move_and_slide()
 	_mettre_a_jour_animation()
+
+
+## Si la scène contient un réseau de routes (groupe « routes »), les pieds du
+## joueur restent collés à la route la plus proche. Sinon, déplacement libre.
+func _suivre_routes(delta: float) -> void:
+	if _routes == null:
+		_routes = get_tree().get_first_node_in_group("routes")
+		if _routes == null:
+			return
+	var pieds := Vector2(0.0, 178.0 * anim.scale.y * global_scale.y)
+	if not _routes_initialisees:
+		# Au tout début : on pose directement le joueur sur la route.
+		_routes_initialisees = true
+		global_position = _routes.projeter(global_position + pieds) - pieds
+		velocity = Vector2.ZERO
+		return
+	if velocity == Vector2.ZERO:
+		return
+	var actuel := global_position + pieds
+	var cible: Vector2 = _routes.projeter(actuel + velocity * delta)
+	velocity = ((cible - actuel) / delta).limit_length(vitesse)
 
 
 func _unhandled_input(event: InputEvent) -> void:
